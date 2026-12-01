@@ -106,7 +106,8 @@ def build():
             assert t in research_by_id, f"news {n['id']}: unknown topic '{t}'"
 
     news.sort(key=lambda n: n["date"], reverse=True)
-    pubs.sort(key=lambda p: (p["year"], p.get("id")), reverse=True)
+    # Stable sort: within a year, keep the order of publications.json (newest first).
+    pubs.sort(key=lambda p: p["year"], reverse=True)
 
     heroes = site.get("hero_images") or ([site["hero_image"]] if site.get("hero_image") else [])
     site["hero_images"] = [h for h in heroes if (ROOT / h).exists()]
