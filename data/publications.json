@@ -129,7 +129,7 @@
     "topics": [
       "yb-hybrid"
     ],
-    "image": "assets/news/2025-06-10-clock-sideband-cooling-of-neutral-yb-atoms-in-magi.jpg",
+    "image": "assets/publications/kroeze-2025-isotope-agnostic-motional-ground-state.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -203,7 +203,7 @@
     "topics": [
       "cs-microscope"
     ],
-    "image": "assets/news/2024-12-13-realization-of-strongly-interacting-meissner-phase.jpg",
+    "image": "assets/publications/impertro-2025-strongly-interacting-meissner.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -222,7 +222,7 @@
     "topics": [
       "theory"
     ],
-    "image": "assets/news/2024-09-08-emergent-topology-in-bose-hubbard-ladders.jpg",
+    "image": "assets/publications/wellnitz-2025-emergent-interaction-induced-topology.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -241,7 +241,7 @@
     "topics": [
       "theory"
     ],
-    "image": "assets/news/2024-07-12-quantum-transport-from-wave-function-snapshots.jpg",
+    "image": "assets/publications/bhakuni-2024-diagnosing-quantum-transport.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -260,7 +260,7 @@
     "topics": [
       "theory"
     ],
-    "image": "assets/news/2024-10-17-flux-attachment-for-bosons-on-a-lattice.jpg",
+    "image": "assets/publications/kamal-2024-floquet-flux-attachment.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -279,7 +279,7 @@
     "topics": [
       "theory"
     ],
-    "image": "assets/news/2024-03-15-anomalous-floquet-anderson-insulators.jpg",
+    "image": "assets/publications/dutta-2024-the-anomalous-floquet.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -298,7 +298,7 @@
     "topics": [
       "cs-microscope"
     ],
-    "image": "assets/news/2024-08-05-local-readout-and-control-of-current-and-kinetic-e.jpg",
+    "image": "assets/publications/impertro-2024-local-readout-and.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -317,7 +317,7 @@
     "topics": [
       "theory"
     ],
-    "image": "assets/news/2025-01-15-cold-atom-quantum-simulators-of-gauge-theories.jpg",
+    "image": "assets/publications/halimeh-2025-cold-atom-quantum-simulators.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -336,7 +336,7 @@
     "topics": [
       "theory"
     ],
-    "image": "assets/news/2024-05-01-disorder-induced-topological-phase-transitions.jpg",
+    "image": "assets/publications/zheng-2024-floquet-topological-phase.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -355,7 +355,7 @@
     "topics": [
       "theory"
     ],
-    "image": "assets/news/2024-04-08-frustrated-extended-bose-hubbard-models.jpg",
+    "image": "assets/publications/baldelli-2024-frustrated-extended-bose-hubbard.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -393,7 +393,7 @@
     "topics": [
       "theory"
     ],
-    "image": "assets/news/2024-04-16-cold-atom-elevator.jpg",
+    "image": "assets/publications/wang-2024-the-cold-atom-elevator.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -431,7 +431,7 @@
     "topics": [
       "yb-hybrid"
     ],
-    "image": "assets/news/2023-05-31-state-dependent-potentials-for-neutral-yb-atoms.jpg",
+    "image": "assets/publications/hohn-2023-state-dependent-potentials-for.jpg",
     "highlight": false,
     "type": "journal"
   },
