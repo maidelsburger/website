@@ -215,6 +215,22 @@
             "image": "assets/research/cs-flux-ladder.jpg",
             "caption": "!{a} Schematic of the flux ladder; !{b} Phase diagram",
             "wide": true
+          },
+          {
+            "title": "Dynamical preparation of U(1) quantum spin liquids",
+            "paragraphs": [
+              "Quantum spin liquids are highly entangled phases of matter that evade conventional symmetry-breaking order even at zero temperature. They host emergent gauge fields and fractionalized excitations, and play a central role in our understanding of frustrated magnetism and lattice gauge theories. Despite decades of theoretical work, preparing and microscopically characterizing such states remains an outstanding challenge.",
+              "In our recent work, we dynamically prepared extended regions of a two-dimensional U(1) quantum spin liquid in our caesium quantum gas microscope. Correlated pair hopping in a tilted superlattice potential realizes a monomer\u2013dimer model that implements a (2+1)D U(1) lattice gauge theory with dynamical matter. Starting from a simple product state, a non-equilibrium sweep protocol prepares an equal-amplitude superposition of exponentially many dimer coverings \u2014 a Rokhsar\u2013Kivelson-type spin-liquid state \u2014 extending over regions of about 100 lattice sites. Site-resolved snapshots give us direct access to its characteristic features: an emergent Gauss's law, algebraically decaying dimer\u2013dimer correlations, pinch points in the structure factor and, via round-trip interferometry, the coherent nature of the prepared superposition."
+            ],
+            "links": [
+              {
+                "label": "Recent preprint: S. Karch et al., arXiv:2604.24744",
+                "url": "https://arxiv.org/abs/2604.24744"
+              }
+            ],
+            "image": "assets/research/cs-qsl.jpg",
+            "caption": "!{a} Implementation of the 2D monomer\u2013dimer model via correlated hopping in a tilted superlattice; !{b} Site-resolved fluorescence images with parity-projected and dimer-resolved snapshots revealing the quantum spin liquid regions.",
+            "wide": true
           }
         ]
       }
