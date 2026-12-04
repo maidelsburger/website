@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-04-first-yb-tweezer-array",
+    "date": "2026-12-04",
+    "title": "Our first ^{171}Yb tweezer array!",
+    "summary": "Big milestone for the YDFC experiment at MPQ: we trapped our first array of ^{171}Yb atoms in optical tweezers!",
+    "body": [
+      "Big milestone for the YDFC experiment at MPQ: we trapped our first array of ^{171}Yb atoms in optical tweezers!",
+      "The image shows the fluorescence of ^{171}Yb atoms trapped in a 5\u00d75 array of optical tweezers.",
+      "Congratulations to the whole YDFC team!"
+    ],
+    "image": "assets/news/2026-12-04-first-yb-tweezer-array.jpg",
+    "topics": [
+      "ydfc"
+    ],
+    "people": [],
+    "link": "",
+    "thumb": "assets/news/2026-12-04-first-yb-tweezer-array-thumb.jpg"
+  },
+  {
     "id": "2026-12-01-anomalous-floquet-anderson-preprint",
     "date": "2026-12-01",
     "title": "Our new preprint on anomalous Floquet-Anderson insulators is online!",
