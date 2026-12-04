@@ -165,7 +165,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/abdalla-2025-terrestrial-very-long-baseline-atom.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -374,7 +374,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/sahay-2024-superconductivity-in-a.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -507,7 +507,7 @@
     "topics": [
       "cs-microscope"
     ],
-    "image": "",
+    "image": "assets/publications/impertro-2023-an-unsupervised-deep.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -564,7 +564,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/wienand-2022-thouless-pumps-and.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -583,7 +583,7 @@
     "topics": [
       "cs-microscope"
     ],
-    "image": "",
+    "image": "assets/publications/klostermann-2022-fast-long-distance-transport.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -602,7 +602,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/halimeh-2022-stabilizing-lattice-gauge.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -619,7 +619,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/kohlert-2023-exploring-the-regime.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -655,7 +655,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/aidelsburger-2021-cold-atoms-meet.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -672,7 +672,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/bharath-2021-benchmarking-a-novel.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -691,7 +691,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/homeier-2021-z2-lattice-gauge.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -710,7 +710,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/palm-2021-bosonic-pfaffian-state.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -727,7 +727,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/scherg-2021-observing-non-ergodicity-due.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -746,7 +746,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/gonzalez-cuadra-2020-the-rotor-jackiw-rebbi.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -784,7 +784,7 @@
     "topics": [
       "k-hexagonal"
     ],
-    "image": "",
+    "image": "assets/publications/wintersperger-2020-parametric-instabilities-of.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -803,7 +803,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/cheng-2019-topological-proximity-effects.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -820,7 +820,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/schweizer-2019-floquet-approach-to.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -839,7 +839,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/hayward-2018-topological-charge-pumping.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -858,7 +858,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/barbiero-2019-coupling-ultracold-matter.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -875,7 +875,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/kohlert-2019-observation-of-many-body.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -892,7 +892,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/scherg-2018-non-equilibrium-mass-transport.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -926,7 +926,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/ville-2018-sound-propagation-in.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -943,7 +943,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/saint-jalm-2018-resonant-light-diffusion-in.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -960,7 +960,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/aidelsburger-2018-artificial-gauge-fields-b.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -977,7 +977,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/corman-2017-transmission-of-near-resonant.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -994,7 +994,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/aidelsburger-2017-relaxation-dynamics-in.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1011,7 +1011,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/ville-2017-loading-and-compression.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1045,7 +1045,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/lohse-2016-a-thouless-quantum.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1064,7 +1064,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/mazza-2015-methods-for-detecting.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1100,7 +1100,7 @@
     "topics": [
       "theory"
     ],
-    "image": "",
+    "image": "assets/publications/goldman-2015-periodically-driven-quantum-matter.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1117,7 +1117,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/aidelsburger-2015-measuring-the-chern.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1134,7 +1134,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/atala-2014-observation-of-chiral.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1151,7 +1151,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/aidelsburger-2013-realization-of-the.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1168,7 +1168,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/atala-2013-direct-measurement-of.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1185,7 +1185,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/aidelsburger-2013-experimental-realization-of.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1202,7 +1202,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/nascimbene-2012-experimental-realization-of.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1219,7 +1219,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/aidelsburger-2011-experimental-realization-of.jpg",
     "highlight": false,
     "type": "journal"
   },
@@ -1236,7 +1236,7 @@
     "url": "",
     "pdf": "",
     "topics": [],
-    "image": "",
+    "image": "assets/publications/chen-2011-controlling-correlated-tunneling.jpg",
     "highlight": false,
     "type": "journal"
   },
