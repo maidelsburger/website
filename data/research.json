@@ -26,7 +26,7 @@
             ],
             "links": [
               {
-                "label": "Review: Cold-atom quantum simulators of gauge theories, J. C. Halimeh, M. Aidelsburger, F. Grusdt, P. Hauke, B. Yang, Nature Physics 21, 25–36 (2025)",
+                "label": "Review: Cold-atom quantum simulators of gauge theories, J. C. Halimeh, M. Aidelsburger, F. Grusdt, P. Hauke, B. Yang, Nature Physics 21, 25\u201336 (2025)",
                 "url": "https://www.nature.com/articles/s41567-024-02721-8"
               }
             ]
@@ -42,7 +42,7 @@
             "caption": "Simplified energy-level spectrum of neutral Yb atoms (left). Clock-spectroscopy signal obtained after loading a laser-cooled cloud of ^{174}Yb atoms into a 1D magic-wavelength optical lattice at 759 nm (right).",
             "paragraphs": [
               "Alkaline-earth(-like) atoms such as Yb offer unique opportunities for state-dependent potentials with low scattering rates, high-precision spectroscopy techniques using the ultra-narrow optical clock transition and exotic SU(N)-symmetric interactions.",
-              "Yb offers several convenient isotopes. We work with the bosonic isotope ^{174}Yb and the two fermionic isotopes ^{171}Yb and ^{173}Yb. While the bosonic isotopes have a nuclear spin I=0, the two fermionic ones have I=1/2 and I=5/2, respectively, which offer unique opportunities for quantum simulation. Yb has two valence electrons, so the internal level structure splits into singlet- and triplet-energy states as shown in the simplified spectrum. The broad transition at 399 nm, which connects the states ^{1}S_{0} and ^{1}P_{1}, is used for slowing the atoms and transverse cooling in a 2D magneto-optical trap. The narrow intercombination line ^{1}S_{0}–^{3}P_{1} at 556 nm is used to cool the atoms further in a 3D magneto-optical trap. Since this transition is rather narrow, we use additional slowing beams at 399 nm to increase the number of atoms that can be cooled in the green 3D MOT. The excited clock state ^{3}P_{0} has an extremely long lifetime on the order of 20 s, which enables a variety of quantum simulation schemes, where the ^{3}P_{0} state plays the role of a second species that can experience largely different optical potentials compared to the ground state ^{1}S_{0}. The two states are connected by an ultra-narrow clock transition at 578 nm."
+              "Yb offers several convenient isotopes. We work with the bosonic isotope ^{174}Yb and the two fermionic isotopes ^{171}Yb and ^{173}Yb. While the bosonic isotopes have a nuclear spin I=0, the two fermionic ones have I=1/2 and I=5/2, respectively, which offer unique opportunities for quantum simulation. Yb has two valence electrons, so the internal level structure splits into singlet- and triplet-energy states as shown in the simplified spectrum. The broad transition at 399 nm, which connects the states ^{1}S_{0} and ^{1}P_{1}, is used for slowing the atoms and transverse cooling in a 2D magneto-optical trap. The narrow intercombination line ^{1}S_{0}\u2013^{3}P_{1} at 556 nm is used to cool the atoms further in a 3D magneto-optical trap. Since this transition is rather narrow, we use additional slowing beams at 399 nm to increase the number of atoms that can be cooled in the green 3D MOT. The excited clock state ^{3}P_{0} has an extremely long lifetime on the order of 20 s, which enables a variety of quantum simulation schemes, where the ^{3}P_{0} state plays the role of a second species that can experience largely different optical potentials compared to the ground state ^{1}S_{0}. The two states are connected by an ultra-narrow clock transition at 578 nm."
             ]
           }
         ]
@@ -55,11 +55,11 @@
             "image": "assets/research/yb-setup.jpg",
             "caption": "Schematic of the main experimental setup.",
             "paragraphs": [
-              "The main source for our experimental setup is a commercial oven from AOSense with an integrated Zeeman slower and a 2D magneto-optical trap (MOT). The Zeeman-slowed atoms pass through a differential pumping section and enter the science cell, which is fully made of glass. In the glass cell the atoms are loaded into a 3D MOT that operates on the narrow ^{1}S_{0}–^{3}P_{1} transition. The capture efficiency of the MOT is enhanced using a set of crossed slowing beams on the ^{1}S_{0}–^{1}P_{1} transition. We then load the atoms from the MOT directly into a 3D optical lattice at the clock-magic wavelength of 759.3 nm and cool them further using sideband cooling on the ultranarrow optical clock transition to reach the absolute ground state on each lattice site. We demonstrated efficient cooling for both ^{171}Yb and ^{174}Yb via chirping the sideband frequency. This is required due to spatial inhomogeneities in 2D and 3D lattices, which persist even in lattices generated at a magic wavelength. With this chirped clock sideband cooling we reach an ultra-low average motional occupation of 0.015 for ^{171}Yb and comparable performance for ^{174}Yb in 2D. We are currently extending this technique to a single plane in the 3D lattice for high-resolution imaging."
+              "The main source for our experimental setup is a commercial oven from AOSense with an integrated Zeeman slower and a 2D magneto-optical trap (MOT). The Zeeman-slowed atoms pass through a differential pumping section and enter the science cell, which is fully made of glass. In the glass cell the atoms are loaded into a 3D MOT that operates on the narrow ^{1}S_{0}\u2013^{3}P_{1} transition. The capture efficiency of the MOT is enhanced using a set of crossed slowing beams on the ^{1}S_{0}\u2013^{1}P_{1} transition. We then load the atoms from the MOT directly into a 3D optical lattice at the clock-magic wavelength of 759.3 nm and cool them further using sideband cooling on the ultranarrow optical clock transition to reach the absolute ground state on each lattice site. We demonstrated efficient cooling for both ^{171}Yb and ^{174}Yb via chirping the sideband frequency. This is required due to spatial inhomogeneities in 2D and 3D lattices, which persist even in lattices generated at a magic wavelength. With this chirped clock sideband cooling we reach an ultra-low average motional occupation of 0.015 for ^{171}Yb and comparable performance for ^{174}Yb in 2D. We are currently extending this technique to a single plane in the 3D lattice for high-resolution imaging."
             ],
             "links": [
               {
-                "label": "Isotope-agnostic motional ground-state cooling of neutral Yb atoms, R. M. Kroeze, R. A. Villela, E. Zu, T. O. Höhn, M. Aidelsburger, Phys. Rev. Res. 7, L042061 (2025)",
+                "label": "Isotope-agnostic motional ground-state cooling of neutral Yb atoms, R. M. Kroeze, R. A. Villela, E. Zu, T. O. H\u00f6hn, M. Aidelsburger, Phys. Rev. Res. 7, L042061 (2025)",
                 "url": "https://journals.aps.org/prresearch/abstract/10.1103/dts5-kxsx"
               }
             ]
@@ -72,7 +72,7 @@
           {
             "title": "",
             "image": "assets/research/yb-array.jpg",
-            "caption": "Averaged fluorescence image of a 10×10 array of single ^{174}Yb atoms generated with 532 nm tweezers.",
+            "caption": "Averaged fluorescence image of a 10\u00d710 array of single ^{174}Yb atoms generated with 532 nm tweezers.",
             "paragraphs": [
               "Traditionally, quantum simulation experiments with ultracold atoms start by preparing degenerate quantum gases in optical dipole traps, which are then adiabatically transferred into optical lattices. Typically, this results in rather long cycle times on the order of several tens of seconds. In our experiment we combine optical tweezer technology with optical lattices to load the atoms directly from the magneto-optical trap into the lattice, thereby reducing the cycle time by at least one order of magnitude. Moreover, the study of real-time dynamics in lattice gauge theories requires the preparation of certain initial states with specific local density distributions, which can be prepared directly with high fidelity using the assembly technique."
             ]
@@ -87,12 +87,12 @@
             "image": "assets/research/yb-polarizability.jpg",
             "caption": "Empirical model of the AC polarizability of the two clock states ^{1}S_{0} and ^{3}P_{0}. Special points, such as magic and tune-out wavelengths, are highlighted.",
             "paragraphs": [
-              "A key ingredient for the quantum simulation experiments planned with Yb atoms is the large variety of state-dependent manipulations that can be realized with rather low scattering rates. However, since the AC polarizabilities for the ^{1}S_{0}–^{3}P_{0} clock transition are not easy to predict using ab-initio theoretical calculations, measurements of distinctive points greatly aid the accuracy of theoretical models.",
-              "We performed several measurements to determine the precise location of distinctive state-(in)dependent wavelengths for ^{174}Yb atoms. Specifically, we determined two magic wavelengths at 652.281(21) THz and 542.50205(19) THz, where the differential light shift on the ^{1}S_{0}–^{3}P_{0} clock transition vanishes, and one tune-out wavelength at 541.8325(4) THz, where the polarizability of the ^{1}S_{0} ground state exhibits a zero crossing. The two new magic wavelengths were identified by spectroscopically interrogating cold ^{174}Yb atoms on the clock transition in a one-dimensional optical lattice. The ground-state tune-out wavelength was determined via a parametric heating scheme. With a simple empirical model, we then extrapolated the ground- and excited-state polarizability over a broad range of wavelengths in the visible spectrum. This model now allows us to predict other wavelengths of interest, such as the location of the ^{3}P_{0} excited-state tune-out, which is relevant for realizing our proposal on lattice gauge theories."
+              "A key ingredient for the quantum simulation experiments planned with Yb atoms is the large variety of state-dependent manipulations that can be realized with rather low scattering rates. However, since the AC polarizabilities for the ^{1}S_{0}\u2013^{3}P_{0} clock transition are not easy to predict using ab-initio theoretical calculations, measurements of distinctive points greatly aid the accuracy of theoretical models.",
+              "We performed several measurements to determine the precise location of distinctive state-(in)dependent wavelengths for ^{174}Yb atoms. Specifically, we determined two magic wavelengths at 652.281(21) THz and 542.50205(19) THz, where the differential light shift on the ^{1}S_{0}\u2013^{3}P_{0} clock transition vanishes, and one tune-out wavelength at 541.8325(4) THz, where the polarizability of the ^{1}S_{0} ground state exhibits a zero crossing. The two new magic wavelengths were identified by spectroscopically interrogating cold ^{174}Yb atoms on the clock transition in a one-dimensional optical lattice. The ground-state tune-out wavelength was determined via a parametric heating scheme. With a simple empirical model, we then extrapolated the ground- and excited-state polarizability over a broad range of wavelengths in the visible spectrum. This model now allows us to predict other wavelengths of interest, such as the location of the ^{3}P_{0} excited-state tune-out, which is relevant for realizing our proposal on lattice gauge theories."
             ],
             "links": [
               {
-                "label": "State-dependent potentials for the ^{1}S_{0} and ^{3}P_{0} clock states of neutral ytterbium atoms, T. O. Höhn*, E. Staub*, G. Brochier, N. Darkwah Oppong, M. Aidelsburger (* equal contribution), Phys. Rev. A 108, 053325 (2023)",
+                "label": "State-dependent potentials for the ^{1}S_{0} and ^{3}P_{0} clock states of neutral ytterbium atoms, T. O. H\u00f6hn*, E. Staub*, G. Brochier, N. Darkwah Oppong, M. Aidelsburger (* equal contribution), Phys. Rev. A 108, 053325 (2023)",
                 "url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.108.053325"
               }
             ]
@@ -109,7 +109,7 @@
             ],
             "links": [
               {
-                "label": "Determining the ^{3}P_{0} excited-state tune-out wavelength of ^{174}Yb in a triple-magic lattice, T. O. Höhn, R. A. Villela, E. Zu, L. Bezzo, R. M. Kroeze, M. Aidelsburger, PRX Quantum 7, 010303 (2026)",
+                "label": "Determining the ^{3}P_{0} excited-state tune-out wavelength of ^{174}Yb in a triple-magic lattice, T. O. H\u00f6hn, R. A. Villela, E. Zu, L. Bezzo, R. M. Kroeze, M. Aidelsburger, PRX Quantum 7, 010303 (2026)",
                 "url": "https://journals.aps.org/prxquantum/abstract/10.1103/32q9-j82c"
               }
             ]
@@ -125,7 +125,7 @@
         "url": "https://edoc.ub.uni-muenchen.de/34813/"
       },
       {
-        "name": "Tim Höhn",
+        "name": "Tim H\u00f6hn",
         "year": 2024,
         "title": "State-dependent potentials and clock ground-state cooling in an ytterbium quantum simulator",
         "url": "https://edoc.ub.uni-muenchen.de/34662/"
@@ -152,7 +152,7 @@
           {
             "title": "",
             "paragraphs": [
-              "We explore the intersection of quantum information science and analog quantum simulation — an exciting frontier for studying complex quantum many-body systems, both in and out of equilibrium. By integrating digital control elements into our analog quantum simulator, we are developing new experimental techniques that allow us to probe novel observables and prepare advanced initial states beyond simple product states in the occupation basis."
+              "We explore the intersection of quantum information science and analog quantum simulation \u2014 an exciting frontier for studying complex quantum many-body systems, both in and out of equilibrium. By integrating digital control elements into our analog quantum simulator, we are developing new experimental techniques that allow us to probe novel observables and prepare advanced initial states beyond simple product states in the occupation basis."
             ],
             "links": [],
             "image": "assets/research/cs-digital-analog.png",
@@ -161,8 +161,8 @@
           {
             "title": "Subsystem return probabilities",
             "paragraphs": [
-              "The probability for a quantum many-body system to return to its initial state after dynamical evolution encodes rich information about the system’s underlying physics, with connections to quantum chaos, many-body dynamics, and high-energy physics. However, this global return probability is typically exponentially suppressed with system size, making it extremely challenging to measure experimentally.",
-              "To overcome this, we introduce the subsystem return probability — a quasi-local observable that captures key features of the global return probability while remaining experimentally accessible. In the short-time regime, we observe a dynamical quantum phase transition driven by genuine higher-order correlations. At long times, the subsystem return probability provides a direct quantitative measure of the effective dimension and structure of the accessible Hilbert space in the thermodynamic limit, which we demonstrate for fragmented Hamiltonians that emerge in the presence of kinetic constraints."
+              "The probability for a quantum many-body system to return to its initial state after dynamical evolution encodes rich information about the system\u2019s underlying physics, with connections to quantum chaos, many-body dynamics, and high-energy physics. However, this global return probability is typically exponentially suppressed with system size, making it extremely challenging to measure experimentally.",
+              "To overcome this, we introduce the subsystem return probability \u2014 a quasi-local observable that captures key features of the global return probability while remaining experimentally accessible. In the short-time regime, we observe a dynamical quantum phase transition driven by genuine higher-order correlations. At long times, the subsystem return probability provides a direct quantitative measure of the effective dimension and structure of the accessible Hilbert space in the thermodynamic limit, which we demonstrate for fragmented Hamiltonians that emerge in the presence of kinetic constraints."
             ],
             "links": [
               {
@@ -171,7 +171,7 @@
               }
             ],
             "image": "assets/research/cs-srp.png",
-            "caption": "Illustration of the initial state |*{ψ}_{0}⟩ and time-evolved state |*{ψ}(*{t})⟩. The SRP measures the probability of finding the initial state bitstring of length *{N} in the time-evolved state snapshots.",
+            "caption": "Illustration of the initial state |*{\u03c8}_{0}\u27e9 and time-evolved state |*{\u03c8}(*{t})\u27e9. The SRP measures the probability of finding the initial state bitstring of length *{N} in the time-evolved state snapshots.",
             "width": 440,
             "align": "left"
           },
@@ -179,7 +179,7 @@
             "title": "Arbitrary nearest-neighbor orbital operators",
             "paragraphs": [
               "We have developed a novel technique for state preparation and readout based on optical superlattice potentials, enabling local manipulations at the level of individual bonds within an optical lattice.",
-              "Quantum gas microscopes have transformed quantum simulations with ultracold atoms by providing access to single-site resolved images of quantum many-body systems. However, most measurements so far have been limited to the occupation basis. In our recent work, we demonstrate how kinetic operators — such as kinetic energy and current operators — can be measured and controlled with single-bond resolution. Beyond simple expectation values, our single-shot measurements provide access to full counting statistics and higher-order correlation functions."
+              "Quantum gas microscopes have transformed quantum simulations with ultracold atoms by providing access to single-site resolved images of quantum many-body systems. However, most measurements so far have been limited to the occupation basis. In our recent work, we demonstrate how kinetic operators \u2014 such as kinetic energy and current operators \u2014 can be measured and controlled with single-bond resolution. Beyond simple expectation values, our single-shot measurements provide access to full counting statistics and higher-order correlation functions."
             ],
             "links": [
               {
@@ -203,7 +203,7 @@
             "title": "",
             "paragraphs": [
               "Neutral atoms in optical lattices offer exceptional opportunities for exploring complex quantum many-body systems within a highly controlled environment. A natural class of models readily accessible in these systems are Hubbard models, where particle dynamics are governed by the interplay between tunneling and on-site interactions. In contrast, quantum simulation of strongly correlated topological phases of matter requires the development of novel engineering techniques, as the relevant microscopic interactions do not naturally arise in these systems.",
-              "In this context, Floquet engineering — also known as periodic driving — has emerged as a powerful method. Over the past decade, it has been successfully employed to realize a variety of lattice models with topological band structures. However, extending it to many-particle strongly-interacting systems remains a significant challenge, mainly due to heating induced by the periodic drive.",
+              "In this context, Floquet engineering \u2014 also known as periodic driving \u2014 has emerged as a powerful method. Over the past decade, it has been successfully employed to realize a variety of lattice models with topological band structures. However, extending it to many-particle strongly-interacting systems remains a significant challenge, mainly due to heating induced by the periodic drive.",
               "In a recent study, we were able to leverage the new capabilities of our caesium quantum gas microscope to realize a large Floquet-engineered many-body flux ladder with about 24 hard-core bosons at half filling in a low-entropy state, whose temperature we benchmarked to be on the order of the tunnel coupling. By tuning the coupling ratio K/J we explore the phase diagram, which exhibits a transition from a Meissner to a vortex regime. These results mark an exciting first step toward realizing large fractional Chern insulators with cold atoms, opening the door to studying topological order and exotic anyonic excitations with microscopic resolution and control."
             ],
             "links": [
@@ -276,12 +276,12 @@
             "image": "assets/research/k-driving-scheme.jpg",
             "caption": "Schematic of the periodically-driven honeycomb lattice, where the tunneling bonds are varied in strength.",
             "paragraphs": [
-              "Floquet engineering not only enables the realization of model Hamiltonians beyond static systems, but also the creation of novel phases of matter with no static analog. A striking example is 2D systems with zero Chern numbers that still host topologically protected chiral edge modes — known as anomalous Floquet topological systems. These are described by a generalized bulk-boundary correspondence that extends the static case, linking bulk topology to edge mode structure.",
-              "We developed a periodic driving protocol in hexagonal optical lattices by modulating the three tunnel couplings over time. This scheme hosts a variety of distinct Floquet topological regimes, including conventional and anomalous Floquet topological phases. By tracking the closing of the quasienergy gaps at high-symmetry points as a function of the drive parameters, we mapped out the phase diagram and realized a regime in which all Chern numbers vanish while chiral edge modes persist — the hallmark of the anomalous Floquet topological phase."
+              "Floquet engineering not only enables the realization of model Hamiltonians beyond static systems, but also the creation of novel phases of matter with no static analog. A striking example is 2D systems with zero Chern numbers that still host topologically protected chiral edge modes \u2014 known as anomalous Floquet topological systems. These are described by a generalized bulk-boundary correspondence that extends the static case, linking bulk topology to edge mode structure.",
+              "We developed a periodic driving protocol in hexagonal optical lattices by modulating the three tunnel couplings over time. This scheme hosts a variety of distinct Floquet topological regimes, including conventional and anomalous Floquet topological phases. By tracking the closing of the quasienergy gaps at high-symmetry points as a function of the drive parameters, we mapped out the phase diagram and realized a regime in which all Chern numbers vanish while chiral edge modes persist \u2014 the hallmark of the anomalous Floquet topological phase."
             ],
             "links": [
               {
-                "label": "Realization of anomalous Floquet topological systems with ultracold atoms, K. Wintersperger et al., Nature Physics 16, 1058–1063 (2020)",
+                "label": "Realization of anomalous Floquet topological systems with ultracold atoms, K. Wintersperger et al., Nature Physics 16, 1058\u20131063 (2020)",
                 "url": "https://doi.org/10.1038/s41567-020-0949-y"
               }
             ],
@@ -299,7 +299,7 @@
             ],
             "links": [
               {
-                "label": "Real-space detection and manipulation of topological edge modes with ultracold atoms, C. Braun et al., Nature Physics 20, 1306–1312 (2024)",
+                "label": "Real-space detection and manipulation of topological edge modes with ultracold atoms, C. Braun et al., Nature Physics 20, 1306\u20131312 (2024)",
                 "url": "https://doi.org/10.1038/s41567-024-02506-z"
               }
             ],
@@ -376,14 +376,14 @@
         ]
       },
       {
-        "heading": "Qubit encodings in ^{171}Yb — the “omg” architecture",
+        "heading": "Qubit encodings in ^{171}Yb \u2014 the \u201comg\u201d architecture",
         "subs": [
           {
             "title": "",
             "image": "assets/research/ryd-omg-levels.jpg",
-            "caption": "Possible qubit encodings in ^{171}Yb: ground-state nuclear-spin qubit |g⟩, metastable qubit |m⟩, optical qubit |o⟩ and the Rydberg state |r⟩ used to induce interactions.",
+            "caption": "Possible qubit encodings in ^{171}Yb: ground-state nuclear-spin qubit |g\u27e9, metastable qubit |m\u27e9, optical qubit |o\u27e9 and the Rydberg state |r\u27e9 used to induce interactions.",
             "paragraphs": [
-              "Neutral Yb atoms have two valence electrons, hence the level structure decomposes into singlet and triplet states. The absolute ground state ^{1}S_{0} is labeled |g⟩ and the excited clock state ^{3}P_{0} |m⟩. The optical transition connecting the two clock states is weakly allowed for the fermionic isotopes with an ultranarrow linewidth, which is used in optical lattice clocks, forming the optical qubit |o⟩. The unique feature of the fermionic isotope ^{171}Yb is that it has a nuclear spin I=1/2, which supports multiple qubit encodings."
+              "Neutral Yb atoms have two valence electrons, hence the level structure decomposes into singlet and triplet states. The absolute ground state ^{1}S_{0} is labeled |g\u27e9 and the excited clock state ^{3}P_{0} |m\u27e9. The optical transition connecting the two clock states is weakly allowed for the fermionic isotopes with an ultranarrow linewidth, which is used in optical lattice clocks, forming the optical qubit |o\u27e9. The unique feature of the fermionic isotope ^{171}Yb is that it has a nuclear spin I=1/2, which supports multiple qubit encodings."
             ]
           }
         ]
@@ -397,7 +397,7 @@
             "wide": true,
             "caption": "Averaged fluorescence image of individual ^{171}Yb atoms confined in a 2D array of 64 optical tweezers arranged in pairs, generated using crossed acousto-optic deflectors (AODs).",
             "paragraphs": [
-              "In order to achieve high-fidelity control on the optical clock transition, we work with tweezer traps at the clock-magic wavelength of 759 nm, where the differential light shift for that transition vanishes. The atoms are loaded from a magneto-optical trap operating on the ^{1}S_{0} → ^{3}P_{1} transition, with enhanced loading fidelities of about 80%."
+              "In order to achieve high-fidelity control on the optical clock transition, we work with tweezer traps at the clock-magic wavelength of 759 nm, where the differential light shift for that transition vanishes. The atoms are loaded from a magneto-optical trap operating on the ^{1}S_{0} \u2192 ^{3}P_{1} transition, with enhanced loading fidelities of about 80%."
             ]
           },
           {
@@ -405,7 +405,7 @@
             "image": "assets/research/ryd-rabi-beating.jpg",
             "caption": "Rabi oscillations on the Rydberg transition for atom pairs: the characteristic beating pattern arises from singly and doubly occupied neighboring tweezers.",
             "paragraphs": [
-              "We group the atoms into pairs to study Rydberg-mediated interactions between neighboring sites. When driving the excitation to a Rydberg state, we observe the first signatures of pair interactions. For neighboring pairs, the Rabi coupling is enhanced by a factor of √2, reflecting the strong interactions between atoms in the excited Rydberg level. The resulting signal exhibits a characteristic beating pattern arising from singly and doubly occupied neighboring tweezers."
+              "We group the atoms into pairs to study Rydberg-mediated interactions between neighboring sites. When driving the excitation to a Rydberg state, we observe the first signatures of pair interactions. For neighboring pairs, the Rabi coupling is enhanced by a factor of \u221a2, reflecting the strong interactions between atoms in the excited Rydberg level. The resulting signal exhibits a characteristic beating pattern arising from singly and doubly occupied neighboring tweezers."
             ]
           }
         ]
@@ -434,7 +434,7 @@
             "image": "assets/research/ydfc-clock-states.jpg",
             "caption": "Available clock states in neutral Yb.",
             "paragraphs": [
-              "Alkaline-earth(-like) atoms, such as Yb, constitute the most precise optical clocks we have today. Combining high-precision spectroscopy with quantum information protocols opens exciting new ways for quantum metrology and sensing. At the same time Yb is a particularly interesting candidate for searches of new physics. This is enabled by a number of additional clock transitions that have been proposed for tests of local position invariance, local Lorentz invariance and α-variation, potentially providing access to novel searches for dark matter and new forces beyond the Standard Model. These tests leverage the enhanced sensitivity of an inner-shell clock transition to the 4f^{13}5d6s^{2} (J = 2) state."
+              "Alkaline-earth(-like) atoms, such as Yb, constitute the most precise optical clocks we have today. Combining high-precision spectroscopy with quantum information protocols opens exciting new ways for quantum metrology and sensing. At the same time Yb is a particularly interesting candidate for searches of new physics. This is enabled by a number of additional clock transitions that have been proposed for tests of local position invariance, local Lorentz invariance and \u03b1-variation, potentially providing access to novel searches for dark matter and new forces beyond the Standard Model. These tests leverage the enhanced sensitivity of an inner-shell clock transition to the 4f^{13}5d6s^{2} (J = 2) state."
             ]
           },
           {
@@ -452,11 +452,12 @@
         "subs": [
           {
             "title": "",
-            "image": "assets/research/ydfc-mot.jpg",
+            "image": "assets/research/ydfc-timeline.jpg",
             "wide": true,
-            "caption": "After moving we quickly got our first 3D MOT of bosonic ^{174}Yb and fermionic ^{171}Yb!",
+            "caption": "Timeline of our experimental progress \u2014 from the start in March 2024 to the first ^{171}Yb tweezer array in December 2026.",
             "paragraphs": [
-              "Since August 2025, our new lab space has been ready and we started setting up the infrastructure. Shortly after moving we obtained our first 3D magneto-optical trap of bosonic ^{174}Yb and fermionic ^{171}Yb."
+              "Since August 2025, our new lab space has been ready and we started setting up the infrastructure. Shortly after moving we obtained our first 3D magneto-optical trap of bosonic ^{174}Yb and fermionic ^{171}Yb.",
+              "In December 2026 we reached the next milestone: our first array of ^{171}Yb atoms trapped in optical tweezers."
             ]
           }
         ]
@@ -492,7 +493,7 @@
       },
       {
         "name": "Jean Dalibard",
-        "affiliation": "Collège de France & LKB, Paris",
+        "affiliation": "Coll\u00e8ge de France & LKB, Paris",
         "link": "https://www.college-de-france.fr/fr/chaire/jean-dalibard-atomes-et-rayonnement-chaire-statutaire"
       },
       {
@@ -502,11 +503,11 @@
       },
       {
         "name": "Eugene Demler",
-        "affiliation": "ETH Zürich",
+        "affiliation": "ETH Z\u00fcrich",
         "link": "https://www.phys.ethz.ch/de/das-departement/personen/person-detail.edemler.html"
       },
       {
-        "name": "André Eckardt",
+        "name": "Andr\u00e9 Eckardt",
         "affiliation": "TU Berlin",
         "link": "https://www.itp.tu-berlin.de/eckardt/"
       },
@@ -527,7 +528,7 @@
       },
       {
         "name": "Fabian Heidrich-Meisner",
-        "affiliation": "University of Göttingen",
+        "affiliation": "University of G\u00f6ttingen",
         "link": "https://uni-goettingen.de/en/444185.html"
       },
       {
@@ -562,7 +563,7 @@
       },
       {
         "name": "Luis Santos",
-        "affiliation": "Leibniz Universität Hannover",
+        "affiliation": "Leibniz Universit\u00e4t Hannover",
         "link": "https://www.itp.uni-hannover.de/arbeitsgruppen/luis-santos"
       },
       {
