@@ -11,6 +11,7 @@
   {% if n.publication %}<p class="orig-pub"><strong>Original publication:</strong><br>
   <em>{{ n.publication.title|supsub }}</em><br>
   {{ n.publication.authors }}<br>
+  {% if n.publication.journal %}{% if n.publication.url %}<a href="{{ n.publication.url }}" rel="noopener">{{ n.publication.journal|supsub }}</a>{% else %}{{ n.publication.journal|supsub }}{% endif %}<br>{% endif %}
   {% if n.publication.arxiv %}<a href="https://arxiv.org/abs/{{ n.publication.arxiv }}" rel="noopener">arXiv:{{ n.publication.arxiv }}</a>{% endif %}</p>{% endif %}
   {% if n.images %}<div class="gallery">{% for g in n.images %}<a href="{{ rel }}{{ g }}">{{ m.img(g, n.title, 'gallery-img') }}</a>{% endfor %}</div>{% endif %}
   {% if n.link %}<p><a href="{{ n.link }}" rel="noopener">Read more →</a></p>{% endif %}

@@ -218,14 +218,21 @@
     "title": "Our new paper on non-equilibrium quantum spin liquids is online!",
     "summary": "In this work we prepare and study quantum spin liquids in 2D optical superlattices.",
     "body": [
-      "In this work we prepare and study quantum spin liquids in 2D optical superlattices using our caesium quantum gas microscope."
+      "In this work we prepare and study quantum spin liquids in 2D optical superlattices using our caesium quantum gas microscope.",
+      "Quantum spin liquids are highly entangled phases of matter that evade conventional symmetry-breaking order even at zero temperature. They host emergent gauge fields and fractionalized excitations, and play a central role in our understanding of frustrated magnetism and lattice gauge theories. Despite decades of theoretical work, preparing and microscopically characterizing such states remains an outstanding challenge.",
+      "In our recent work, we dynamically prepared extended regions of a two-dimensional U(1) quantum spin liquid in our caesium quantum gas microscope. Correlated pair hopping in a tilted superlattice potential realizes a monomer–dimer model that implements a (2+1)D U(1) lattice gauge theory with dynamical matter. Starting from a simple product state, a non-equilibrium sweep protocol prepares an equal-amplitude superposition of exponentially many dimer coverings — a Rokhsar–Kivelson-type spin-liquid state — extending over regions of about 100 lattice sites. Site-resolved snapshots give us direct access to its characteristic features: an emergent Gauss's law, algebraically decaying dimer–dimer correlations, pinch points in the structure factor and, via round-trip interferometry, the coherent nature of the prepared superposition."
     ],
     "image": "assets/news/2026-04-28-spin-liquid.jpg",
     "topics": [
       "cs-microscope"
     ],
     "people": [],
-    "link": ""
+    "link": "https://arxiv.org/abs/2604.24744",
+    "publication": {
+      "title": "Dynamical preparation of U(1) quantum spin liquids in an analogue quantum simulator",
+      "authors": "Simon Karch, Melissa Will, Irene Prieto Rodriguez, Nikolas Liebster, SeungJung Huh, Michael Knap, Frank Pollmann, Clemens Kuhlenkamp, Immanuel Bloch, Monika Aidelsburger",
+      "arxiv": "2604.24744"
+    }
   },
   {
     "id": "2026-03-03-liebster-dpg",
@@ -254,8 +261,7 @@
       "This phenomenon is known as a tune-out wavelength. At such a wavelength, the light-induced energy shift of a particular atomic state vanishes, even at high light intensity. While tune-out wavelengths have been measured for atoms in their ground state, accurately determining them for excited-state atoms has so far remained elusive — excited atoms typically have a short lifetime and are highly sensitive to their environment.",
       "“To find this wavelength, we needed to measure tiny light-induced perturbations on fragile atoms,” explains Tim Höhn, the lead author of the study. “Any extra heating, collisions, or photon scattering immediately reduces the achievable precision.”",
       "The team succeeded by trapping ultracold atoms in a two-dimensional optical lattice at the clock-magic wavelength and cooling them on the ultranarrow optical clock transition. The lattice isolates atoms from each other, suppressing detrimental collisions, and the ultralow temperatures allow the trapping light to be reduced, extending excited-state lifetimes from a few hundred milliseconds to over five seconds. Together, these advances enabled an accurate determination of the excited-state tune-out wavelength.",
-      "This form of state-dependent “colourblindness” opens new possibilities for designing tailored quantum systems: quantum simulation of many-body systems in which different internal states experience different potentials, fast and scalable assembly of dense atom arrays, and high-fidelity local addressing in neutral-atom quantum computers.",
-      "Original publication: Determining the ^{3}P_{0} excited-state tune-out wavelength of ^{174}Yb in a triple-magic lattice, T. O. Höhn, R. A. Villela, E. Zu, L. Bezzo, R. M. Kroeze, M. Aidelsburger, PRX Quantum 7, 010303 (2026)"
+      "This form of state-dependent “colourblindness” opens new possibilities for designing tailored quantum systems: quantum simulation of many-body systems in which different internal states experience different potentials, fast and scalable assembly of dense atom arrays, and high-fidelity local addressing in neutral-atom quantum computers."
     ],
     "image": "assets/news/2026-01-30-when-atoms-lose-their-sense-of-colour.jpg",
     "images": [
@@ -266,7 +272,14 @@
       "yb-hybrid"
     ],
     "people": [],
-    "link": "https://www.mpq.mpg.de/7221882/01-when-atoms-lose-their-sense-of-colour"
+    "link": "https://www.mpq.mpg.de/7221882/01-when-atoms-lose-their-sense-of-colour",
+    "publication": {
+      "title": "Determining the ^{3}P_{0} excited-state tune-out wavelength of ^{174}Yb in a triple-magic lattice",
+      "authors": "Tim O. Höhn, René A. Villela, Er Zu, Leonardo Bezzo, Ronen M. Kroeze, Monika Aidelsburger",
+      "journal": "PRX Quantum !{7}, 010303 (2026)",
+      "url": "https://doi.org/10.1103/32q9-j82c",
+      "arxiv": "2412.14163"
+    }
   },
   {
     "id": "2025-11-07-yb-microscope",
@@ -307,8 +320,7 @@
     "body": [
       "In this work we observe topological phase transitions in the presence of disorder via mode-matching between the chiral edge mode and a localized BEC.",
       "Left: Schematic drawing of the bandstructure in the Anomalous Floquet and Haldane regime. Right: Observation of chiral edge modes and its tunability with regards to the initial-state properties.",
-      "One of the most fascinating properties of topological phases of matter is their robustness to disorder and imperfections. Although several experimental techniques have been developed to probe the geometric properties of engineered topological Bloch bands with cold atoms, they almost exclusively rely on the translational invariance of the underlying lattice. This prevents direct studies of topology in the presence of disorder, further hindering an extension to disordered interacting topological phases. Here, we identify disorder-driven phase transitions between two distinct Floquet topological phases using the characteristic properties of topological edge modes with ultracold atoms in periodically-driven two-dimensional (2D) optical lattices. Our results constitute an important step towards studying the rich interplay between topology and disorder with cold atoms. Moreover, our measurements confirm that disorder indeed favors the anomalous Floquet topological regime over conventional Hall systems, indicating an enhanced robustness and paving the way towards observing exotic out-of-equilibrium phases such as the anomalous Floquet Anderson insulator.",
-      "Original publication:Probing disorder-driven topological phase transitions via topological edge modes with ultracold atoms in Floquet-engineered honeycomb latticesAlexander Hesse, Johannes Arceri, Moritz Hornung, Christoph Braun, Monika AidelsburgerarXiv:2508.20154"
+      "One of the most fascinating properties of topological phases of matter is their robustness to disorder and imperfections. Although several experimental techniques have been developed to probe the geometric properties of engineered topological Bloch bands with cold atoms, they almost exclusively rely on the translational invariance of the underlying lattice. This prevents direct studies of topology in the presence of disorder, further hindering an extension to disordered interacting topological phases. Here, we identify disorder-driven phase transitions between two distinct Floquet topological phases using the characteristic properties of topological edge modes with ultracold atoms in periodically-driven two-dimensional (2D) optical lattices. Our results constitute an important step towards studying the rich interplay between topology and disorder with cold atoms. Moreover, our measurements confirm that disorder indeed favors the anomalous Floquet topological regime over conventional Hall systems, indicating an enhanced robustness and paving the way towards observing exotic out-of-equilibrium phases such as the anomalous Floquet Anderson insulator."
     ],
     "image": "assets/news/2025-08-29-our-new-paper-on-disorder-driven-topological-phase.jpg",
     "topics": [
@@ -316,7 +328,12 @@
     ],
     "people": [],
     "link": "",
-    "thumb": "assets/news/2025-08-29-our-new-paper-on-disorder-driven-topological-phase-thumb.jpg"
+    "thumb": "assets/news/2025-08-29-our-new-paper-on-disorder-driven-topological-phase-thumb.jpg",
+    "publication": {
+      "title": "Probing disorder-driven topological phase transitions via topological edge modes with ultracold atoms in Floquet-engineered honeycomb lattices",
+      "authors": "Alexander Hesse, Johannes Arceri, Moritz Hornung, Christoph Braun, Monika Aidelsburger",
+      "arxiv": "2508.20154"
+    }
   },
   {
     "id": "2025-08-08-ydfc-move-completed",
@@ -344,15 +361,21 @@
     "body": [
       "Together with our theory colleagues we developed a new scheme for realizing non-Abelian lattice gauge theories with Alkaline-earth(-like) atoms or via Rydberg excitation.",
       "Schematic of the 2D lattice implementation",
-      "Recent advancements in the field of quantum simulation have significantly expanded the potential for applications, particularly in the context of lattice gauge theories (LGTs). Maintaining gauge invariance throughout a simulation remains a central challenge, especially for large-scale non-Abelian LGTs with dynamical matter, which are particularly complex in terms of engineering for experiments. Gauge-symmetry breaking is inevitable in established rishon-based schemes for alkaline-earth-like atoms (AELAs) and controlling the magnitude of its effect is an open challenge. Here, we first construct a minimal model to quantum simulate non-Abelian LGTs ensuring that the gauge constraints are met and explicitly derive their unambiguous non-Abelian nature. Second, we present a proposal for a novel gauge protection scheme using native interactions in AELAs enabling the simulation of toy models of non-Abelian U(2) LGTs with dynamical fermionic matter in (2+1) dimensions on large scales. Due to the simplicity of the gauge protection mechanism, based on a Zeeman shift in combination with superexchange interactions, our scheme can be naturally included in other rishon-based quantum simulation protocols. Third, we extend our approach to a fully scalable, hybrid digital-analog simulator for U(N) LGTs based on Rydberg AELA with variable rishon number. The proposed general mechanism for gauge protection provides a promising path towards the long-awaited simulation of non-Abelian LGTs relevant to particle physics.",
-      "Original publication:Quantum simulation of fermionic non-Abelian lattice gauge theories in (2+1)D with built-in gauge protectionGaia De Paciani, Lukas Homeier, Jad C. Halimeh, Monika Aidelsburger, Fabian Grusdt"
+      "Recent advancements in the field of quantum simulation have significantly expanded the potential for applications, particularly in the context of lattice gauge theories (LGTs). Maintaining gauge invariance throughout a simulation remains a central challenge, especially for large-scale non-Abelian LGTs with dynamical matter, which are particularly complex in terms of engineering for experiments. Gauge-symmetry breaking is inevitable in established rishon-based schemes for alkaline-earth-like atoms (AELAs) and controlling the magnitude of its effect is an open challenge. Here, we first construct a minimal model to quantum simulate non-Abelian LGTs ensuring that the gauge constraints are met and explicitly derive their unambiguous non-Abelian nature. Second, we present a proposal for a novel gauge protection scheme using native interactions in AELAs enabling the simulation of toy models of non-Abelian U(2) LGTs with dynamical fermionic matter in (2+1) dimensions on large scales. Due to the simplicity of the gauge protection mechanism, based on a Zeeman shift in combination with superexchange interactions, our scheme can be naturally included in other rishon-based quantum simulation protocols. Third, we extend our approach to a fully scalable, hybrid digital-analog simulator for U(N) LGTs based on Rydberg AELA with variable rishon number. The proposed general mechanism for gauge protection provides a promising path towards the long-awaited simulation of non-Abelian LGTs relevant to particle physics."
     ],
     "image": "assets/news/2025-06-17-new-proposal-for-realizing-non-abelian-quantum-lin.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Quantum simulation of fermionic non-Abelian lattice gauge theories in (2+1)D with built-in gauge protection",
+      "authors": "Gaia De Paciani, Lukas Homeier, Jad C. Halimeh, Monika Aidelsburger, Fabian Grusdt",
+      "journal": "Phys. Rev. A !{113}, 063327 (2026)",
+      "url": "https://doi.org/10.1103/ngk1-9zy3",
+      "arxiv": "2506.14747"
+    }
   },
   {
     "id": "2025-06-10-clock-sideband-cooling-of-neutral-yb-atoms-in-magi",
@@ -362,8 +385,7 @@
     "body": [
       "We have demonstrated cooling to the absolute motional ground state of Yb in 2D and 3D optical lattices, utilizing the ultranarrow optical clock transition. The study has appeared online in our latest preprint.",
       "Our 3D lattice setup (a) with three clock beams and a repumper beam to effect cooling. Clock sideband spectroscopy (b) reveals ultra-low motional occupation along both horizontal directions.",
-      "Reaching ultralow temperatures is critical for applications in quantum simulation, computing and metrology. Alkaline-earth(-like) atoms are ideally suited for many such applications, but achieving efficient and rapid cooling to the absolute motional ground state remains a significant challenge. We demonstrate how both ^{171}Yb and ^{174}Yb can be cooled to the motional ground state using resolved sideband cooling on the ultranarrow optical clock transition pervasive to alkaline-earth(-like) atoms. Effective operation of this technique in 2D and 3D optical lattice requires chirping the sideband frequency, despite a magic trapping wavelength. With this chirped clock sideband cooling we reach ultra-low average motional occupation of 0.015 for ^{171}Yb and comparable performance in ^{174}Yb. We show straightforward extension of the technique to 3D. The experimental results are underpinned by a robust theory describing sideband spectroscopy using ultranarrow transitions in higher-dimensional lattices. These results open exciting new possibilities for rapid assembly of ultracold neutral atoms in optical lattices for quantum simulation of itinerant particles. Additionally, an efficient path towards high ground-state fractions opens the door for realizing 3D lattice clocks of ^{174}Yb for applications in quantum information and metrology.",
-      "Original publication:Isotope-agnostic motional ground-state cooling of neutral Yb atomsRonen M. Kroeze, René A. Villela, Er Zu, Tim O. Höhn, Monika Aidelsburger"
+      "Reaching ultralow temperatures is critical for applications in quantum simulation, computing and metrology. Alkaline-earth(-like) atoms are ideally suited for many such applications, but achieving efficient and rapid cooling to the absolute motional ground state remains a significant challenge. We demonstrate how both ^{171}Yb and ^{174}Yb can be cooled to the motional ground state using resolved sideband cooling on the ultranarrow optical clock transition pervasive to alkaline-earth(-like) atoms. Effective operation of this technique in 2D and 3D optical lattice requires chirping the sideband frequency, despite a magic trapping wavelength. With this chirped clock sideband cooling we reach ultra-low average motional occupation of 0.015 for ^{171}Yb and comparable performance in ^{174}Yb. We show straightforward extension of the technique to 3D. The experimental results are underpinned by a robust theory describing sideband spectroscopy using ultranarrow transitions in higher-dimensional lattices. These results open exciting new possibilities for rapid assembly of ultracold neutral atoms in optical lattices for quantum simulation of itinerant particles. Additionally, an efficient path towards high ground-state fractions opens the door for realizing 3D lattice clocks of ^{174}Yb for applications in quantum information and metrology."
     ],
     "image": "assets/news/2025-06-10-clock-sideband-cooling-of-neutral-yb-atoms-in-magi.jpg",
     "topics": [
@@ -371,7 +393,14 @@
     ],
     "people": [],
     "link": "",
-    "thumb": "assets/news/2025-06-10-clock-sideband-cooling-of-neutral-yb-atoms-in-magi-thumb.jpg"
+    "thumb": "assets/news/2025-06-10-clock-sideband-cooling-of-neutral-yb-atoms-in-magi-thumb.jpg",
+    "publication": {
+      "title": "Isotope-agnostic motional ground-state cooling of neutral Yb atoms",
+      "authors": "Ronen M. Kroeze, René A. Villela, Er Zu, Tim O. Höhn, Monika Aidelsburger",
+      "journal": "Phys. Rev. Res. !{7}, L042061 (2025)",
+      "url": "https://doi.org/10.1103/dts5-kxsx",
+      "arxiv": "2506.09031"
+    }
   },
   {
     "id": "2025-06-05-alex-successfully-defended-his-phd-thesis",
@@ -465,15 +494,21 @@
     "summary": "Our experimental results have been published in Nature Physics!",
     "body": [
       "Our experimental results have been published in Nature Physics!",
-      "Gauge theories constitute the basis of the Standard Model and provide useful descriptions of various phenomena in condensed matter. Realizing gauge theories on tunable tabletop quantum devices such as cold-atom quantum simulators offers the possibility to study their dynamics from first principles and to probe effects that are out of reach of dedicated particle colliders, such as deviations from gauge invariance. These quantum simulators can potentially provide insights into high-energy and nuclear physics questions, while also serving as a versatile tool for the exploration of topological phases and ergodicity-breaking mechanisms relevant to low-energy many-body physics. Recent years have seen substantial progress in the implementation of (1 + 1)D Abelian gauge theories using ultracold atoms. In this Review, we chronicle these advances, highlighting key developments in stabilizing gauge invariance and scaling up from basic building blocks to large-scale realizations where gauge-theory phenomena can be probed. We offer an outlook on future directions and the requirements for advancing this technology to the next level.",
-      "Original publication:Cold-atom quantum simulators of gauge theoriesJad C. Halimeh, Monika Aidelsburger, Fabian Grusdt, Philipp Hauke & Bing Yang"
+      "Gauge theories constitute the basis of the Standard Model and provide useful descriptions of various phenomena in condensed matter. Realizing gauge theories on tunable tabletop quantum devices such as cold-atom quantum simulators offers the possibility to study their dynamics from first principles and to probe effects that are out of reach of dedicated particle colliders, such as deviations from gauge invariance. These quantum simulators can potentially provide insights into high-energy and nuclear physics questions, while also serving as a versatile tool for the exploration of topological phases and ergodicity-breaking mechanisms relevant to low-energy many-body physics. Recent years have seen substantial progress in the implementation of (1 + 1)D Abelian gauge theories using ultracold atoms. In this Review, we chronicle these advances, highlighting key developments in stabilizing gauge invariance and scaling up from basic building blocks to large-scale realizations where gauge-theory phenomena can be probed. We offer an outlook on future directions and the requirements for advancing this technology to the next level."
     ],
     "image": "assets/news/2025-01-15-cold-atom-quantum-simulators-of-gauge-theories.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Cold-atom quantum simulators of gauge theories",
+      "authors": "Jad C Halimeh, Monika Aidelsburger, Fabian Grusdt, Philipp Hauke, Bing Yang",
+      "journal": "Nature Phys. !{21}, 25-36 (2025)",
+      "url": "https://doi.org/10.1038/s41567-024-02721-8",
+      "arxiv": "2310.12201"
+    }
   },
   {
     "id": "2025-01-15-ronen-kroeze-is-awarded-humboldt-fellowship",
@@ -499,8 +534,7 @@
     "body": [
       "In our latest preprint from the Yb hybrid tweezer-lattice experiment we illustrate the first measurement of a tune-out wavelength for a metastable excited state, utilizing novel molasses and sideband cooling techniques in ^{174}Yb.",
       "Our 3D lattice setup (a) and the relevant transitions (b) to realize a multitude of state-dependent potentials for the lowest states in Yb (c).",
-      "Precise control of optical potentials is crucial for cold atom experiments and plays a key role in quantum computing and simulation. In particular, tune-out wavelengths for alkaline-earth(-like) atoms such as Yb allow for highly state-selective trapping, offering exciting prospects for new approaches in quantum technologies. While several ground-state tune-out wavelengths have been determined already, a measurement of such a wavelength for a metastable excited state has remained elusive so far, as it has been hindered by inelastic collisions and Raman losses. In our work we demonstrate the first such measurement by determining a tune-out wavelength for the metastable ^{3}P_{0}​ clock state in ^{174}Yb at 576.6 nm. This was achieved by isolating individual atoms in a clock-magic lattice at 759 nm and implementing resolved sideband cooling to extend atom lifetimes beyond 5 s. We further enhanced measurement precision using fluorescence imaging in a triple-magic configuration by identifying a new magic angle for the ^{3}P_{1} state and implementing molasses cooling on this intercombination line. These results pave the way for more precise control over cold atom systems, driving progress in quantum information science.",
-      "Original publication:Determining the ^{3}P_{0} excited-state tune-out wavelength of ^{174}Yb in a triple-magic latticeTim O. Höhn, René A. Villela, Er Zu, Leonardo Bezzo, Ronen M. Kroeze, and Monika Aidelsburger"
+      "Precise control of optical potentials is crucial for cold atom experiments and plays a key role in quantum computing and simulation. In particular, tune-out wavelengths for alkaline-earth(-like) atoms such as Yb allow for highly state-selective trapping, offering exciting prospects for new approaches in quantum technologies. While several ground-state tune-out wavelengths have been determined already, a measurement of such a wavelength for a metastable excited state has remained elusive so far, as it has been hindered by inelastic collisions and Raman losses. In our work we demonstrate the first such measurement by determining a tune-out wavelength for the metastable ^{3}P_{0}​ clock state in ^{174}Yb at 576.6 nm. This was achieved by isolating individual atoms in a clock-magic lattice at 759 nm and implementing resolved sideband cooling to extend atom lifetimes beyond 5 s. We further enhanced measurement precision using fluorescence imaging in a triple-magic configuration by identifying a new magic angle for the ^{3}P_{1} state and implementing molasses cooling on this intercombination line. These results pave the way for more precise control over cold atom systems, driving progress in quantum information science."
     ],
     "image": "assets/news/2024-12-19-determining-the-3p0excited-state-tune-out-waveleng.jpg",
     "topics": [
@@ -508,7 +542,14 @@
     ],
     "people": [],
     "link": "",
-    "thumb": "assets/news/2024-12-19-determining-the-3p0excited-state-tune-out-waveleng-thumb.jpg"
+    "thumb": "assets/news/2024-12-19-determining-the-3p0excited-state-tune-out-waveleng-thumb.jpg",
+    "publication": {
+      "title": "Determining the ^{3}P_{0} excited-state tune-out wavelength of ^{174}Yb in a triple-magic lattice",
+      "authors": "Tim O. Höhn, René A. Villela, Er Zu, Leonardo Bezzo, Ronen M. Kroeze, Monika Aidelsburger",
+      "journal": "PRX Quantum !{7}, 010303 (2026)",
+      "url": "https://doi.org/10.1103/32q9-j82c",
+      "arxiv": "2412.14163"
+    }
   },
   {
     "id": "2024-12-13-realization-of-strongly-interacting-meissner-phase",
@@ -570,15 +611,21 @@
     "body": [
       "Our recent study on flux attachment in Cold Atomic Systems has been published!",
       "Flux attachment provides a powerful conceptual framework for understanding certain forms of topological order, including most notably the fractional quantum Hall effect. Despite its ubiquitous use as a theoretical tool, directly realizing flux attachment in a microscopic setting remains an open challenge. Here, we propose a simple approach to realizing flux attachment in a periodically driven (Floquet) system of either spins or hard-core bosons. We demonstrate that such a system naturally realizes correlated hopping interactions and provides a sharp connection between such interactions and flux attachment. Starting with a simple, nearest-neighbor, free boson model, we find evidence—from both a coupled-wire analysis and large-scale density matrix renormalization group simulations—that Floquet flux attachment stabilizes the bosonic integer quantum Hall state at 1/4 filling (on a square lattice), and the Halperin-221 fractional quantum Hall state at 1/6 filling (on a honeycomb lattice). At 1/2 filling on the square lattice, time-reversal symmetry is instead spontaneously broken and bosonic integer quantum Hall states with opposite Hall conductances are degenerate. Finally, we propose an optical-lattice-based implementation of our model on a square lattice and discuss prospects for adiabatic preparation as well as effects of Floquet heating.",
-      "Schematic illustration of a square-lattice (a) with corre-lated-hopping for two species of hard-core bosons and an analogous honeycomb model (b). Phase diagram (c) of the square-lattice model at half filling.",
-      "Original publication:Floquet Flux Attachment in Cold Atomic SystemsHelia Kamal, Jack Kemp, Yin-Chen He, Yohei Fuji, Monika Aidelsburger, Peter Zoller, and Norman Y. Yao"
+      "Schematic illustration of a square-lattice (a) with corre-lated-hopping for two species of hard-core bosons and an analogous honeycomb model (b). Phase diagram (c) of the square-lattice model at half filling."
     ],
     "image": "assets/news/2024-10-17-flux-attachment-for-bosons-on-a-lattice.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Floquet Flux Attachment in Cold Atomic Systems",
+      "authors": "Helia Kamal, Jack Kemp, Yin-Chen He, Yohei Fuji, Monika Aidelsburger, Peter Zoller, Norman Y. Yao",
+      "journal": "Phys. Rev. Lett. !{133}, 163403 (2024)",
+      "url": "https://doi.org/10.1103/physrevlett.133.163403",
+      "arxiv": "2401.08754"
+    }
   },
   {
     "id": "2024-09-23-quanta-challenging-our-perception-of-reality",
@@ -622,15 +669,21 @@
     "body": [
       "Our recent study on emergent interaction-induced topology in a two-leg ladder is online!",
       "We investigate the quantum many-body dynamics of bosonic atoms hopping in a two-leg ladder with strong on-site contact interactions. We observe that when the atoms are prepared in a staggered pattern with pairs of atoms on every other rung, singlon defects, i.e. rungs with only one atom, can localize due to an emergent topological model, even though the underlying model in the absence of interactions admits only topologically trivial states. This emergent topological localization results from the formation of a zero-energy edge mode in an effective lattice formed by two adjacent chains with alternating strong and weak hoping links (Su-Schrieffer-Heeger chains) and opposite staggering which interface at the defect position. Our findings open the opportunity to dynamically generate non-trivial topological behaviors without the need for complex Hamiltonian engineering.",
-      "Bose-Hubbard ladder with rung (leg) hopping.",
-      "Original Publication:Emergent interaction-induced topology in Bose-Hubbard laddersDavid Wellnitz, Gustavo A. Domínguez-Castro, Thomas Bilitewski, Monika Aidelsburger, Ana Maria Rey, and Luis Santos"
+      "Bose-Hubbard ladder with rung (leg) hopping."
     ],
     "image": "assets/news/2024-09-08-emergent-topology-in-bose-hubbard-ladders.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Emergent interaction-induced topology in Bose-Hubbard ladders",
+      "authors": "David Wellnitz, Gustavo A. Domínguez-Castro, Thomas Bilitewski, Monika Aidelsburger, Ana Maria Rey, and Luis Santos",
+      "journal": "Phys. Rev. Res. !{7}, L012012 (2025)",
+      "url": "https://doi.org/10.1103/physrevresearch.7.l012012",
+      "arxiv": "2409.05109"
+    }
   },
   {
     "id": "2024-08-12-investigating-the-role-of-fluctuating-hydrodynamic",
@@ -640,8 +693,7 @@
     "body": [
       "Our experimental results on the application of FHD to describe chaotic quantum systems have been published in Nature Physics!",
       "A fundamental principle of chaotic quantum dynamics is that local subsystems eventually approach a thermal equilibrium state. The corresponding timescales increase with subsystem size as equilibration is limited by the hydrodynamic build-up of fluctuations on extended length scales. We perform large-scale quantum simulations that monitor particle-number fluctuations in tunable ladders of hard-core bosons and explore how the build-up of fluctuations changes as the system crosses over from integrable to fully chaotic dynamics. Our results indicate that the growth of large-scale fluctuations in chaotic, far-from-equilibrium systems is quantitatively determined by equilibrium transport coefficients, in agreement with the predictions of fluctuating hydrodynamics. This emergent hydrodynamic behaviour of subsystem fluctuations provides a test of fluctuation–dissipation relations far from equilibrium and allows the accurate determination of equilibrium transport coefficients using far-from-equilibrium quantum dynamics.",
-      "Snapshot of the density distribution of Cs atoms after time evolution.",
-      "Original publication:Emergence of fluctuating hydrodynamics in chaotic quantum systemsJulian F. Wienand, Simon Karch, Alexander Impertro,Christian Schweizer, Ewan McCulloch, Romain Vasseur, Sarang Gopalakrishnan, Monika Aidelsburger & Immanuel Bloch"
+      "Snapshot of the density distribution of Cs atoms after time evolution."
     ],
     "image": "assets/news/2024-08-12-investigating-the-role-of-fluctuating-hydrodynamic.jpg",
     "topics": [
@@ -649,7 +701,14 @@
     ],
     "people": [],
     "link": "",
-    "thumb": "assets/news/2024-08-12-investigating-the-role-of-fluctuating-hydrodynamic-thumb.jpg"
+    "thumb": "assets/news/2024-08-12-investigating-the-role-of-fluctuating-hydrodynamic-thumb.jpg",
+    "publication": {
+      "title": "Emergence of fluctuating hydrodynamics in chaotic quantum systems",
+      "authors": "Julian F. Wienand, Simon Karch, Alexander Impertro, Christian Schweizer, Ewan McCulloch, Romain Vasseur, Sarang Gopalakrishnan, Monika Aidelsburger, Immanuel Bloch",
+      "journal": "Nature Physics !{20}, 1732-1737 (2024)",
+      "url": "https://doi.org/10.1038/s41567-024-02611-z",
+      "arxiv": "2306.11457"
+    }
   },
   {
     "id": "2024-08-05-local-readout-and-control-of-current-and-kinetic-e",
@@ -708,15 +767,21 @@
     "summary": "Our recent study on quantum transport is online!",
     "body": [
       "Our recent study on quantum transport is online!",
-      "We study nonequilibrium quantum dynamics of spin chains by employing principal component analysis (PCA) on data sets of wave function snapshots and examine how information propagates within these data sets. The quantities we employ are derived from the spectrum of the sample second moment matrix, built directly from data sets. Our investigations on several interacting spin chains featuring distinct spin or energy transport reveal that the growth of data information spreading follows the same dynamical exponents as that of the underlying quantum transport of spin or energy. Specifically, our approach enables an easy, data-driven, and importantly interpretable diagnostic to track energy transport with a limited number of samples, which is usually challenging without any assumption on the Hamiltonian form. These observations are obtained at a modest finite size and evolution time, which aligns with experimental and numerical constraints. Our framework directly applies to experimental quantum simulator data sets of dynamics in higher-dimensional systems, where classical simulation methods usually face significant limitations and apply equally to both near- and far-from-equilibrium quenches.",
-      "Original Publication:Diagnosing quantum transport from wave function snapshotsDevendra Singh Bhakuni, Roberto Verdel, Cristiano Muzzi, Riccardo Andreoni, Monika Aidelsburger and Marcello Dalmonte"
+      "We study nonequilibrium quantum dynamics of spin chains by employing principal component analysis (PCA) on data sets of wave function snapshots and examine how information propagates within these data sets. The quantities we employ are derived from the spectrum of the sample second moment matrix, built directly from data sets. Our investigations on several interacting spin chains featuring distinct spin or energy transport reveal that the growth of data information spreading follows the same dynamical exponents as that of the underlying quantum transport of spin or energy. Specifically, our approach enables an easy, data-driven, and importantly interpretable diagnostic to track energy transport with a limited number of samples, which is usually challenging without any assumption on the Hamiltonian form. These observations are obtained at a modest finite size and evolution time, which aligns with experimental and numerical constraints. Our framework directly applies to experimental quantum simulator data sets of dynamics in higher-dimensional systems, where classical simulation methods usually face significant limitations and apply equally to both near- and far-from-equilibrium quenches."
     ],
     "image": "assets/news/2024-07-12-quantum-transport-from-wave-function-snapshots.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Diagnosing quantum transport from wave function snapshots",
+      "authors": "Devendra Singh Bhakuni, Roberto Verdel, Cristiano Muzzi, Riccardo Andreoni, Monika Aidelsburger, Marcello Dalmonte",
+      "journal": "Phys. Rev. B !{110}, 144204 (2024)",
+      "url": "https://doi.org/10.1103/physrevb.110.144204",
+      "arxiv": "2407.09092"
+    }
   },
   {
     "id": "2024-07-05-new-group-member-dr-fan-jia",
@@ -809,15 +874,21 @@
     "body": [
       "Our experimental results on edge modes have been published in Nature Physics!",
       "Experimental signal of a chiral edge mode. Here two opposite chiralities have been subtracted.",
-      "The bulk–boundary correspondence, a fundamental principle relating the topological invariants of the bulk to the presence of edge states, is modified in periodically driven systems. Conventional bulk topological invariants are insufficient to predict the existence of topological edge modes in such systems. Although ultracold atoms provide excellent settings for clean realizations of Floquet protocols, the observation of real-space edge modes has so far remained elusive. Here we demonstrate an experimental protocol for realizing chiral edge modes in optical lattices through the periodic modulation of the tunnelling rate between neighbouring sites. In particular, we show how to efficiently prepare particles in edge modes in three distinct Floquet topological regimes in a periodically driven honeycomb lattice. Controlling the height and amplitude of the potential step, we characterize the emergence of edge modes and the dependence of their group velocity on the sharpness of the potential step. Our direct observation of topological edge modes provides a tool to study topological phases of matter in the presence of disorder and interactions, where conventional bulk observables are not applicable.",
-      "Original publication:Real-space detection and manipulation of topological edge modes with ultracold atomsChristoph Braun, Raphaël Saint-Jalm, Alexander Hesse, Johannes Arceri, Immanuel Bloch, Monika AidelsburgerNature Physics 20, 1306-1312 (2024)pdf version"
+      "The bulk–boundary correspondence, a fundamental principle relating the topological invariants of the bulk to the presence of edge states, is modified in periodically driven systems. Conventional bulk topological invariants are insufficient to predict the existence of topological edge modes in such systems. Although ultracold atoms provide excellent settings for clean realizations of Floquet protocols, the observation of real-space edge modes has so far remained elusive. Here we demonstrate an experimental protocol for realizing chiral edge modes in optical lattices through the periodic modulation of the tunnelling rate between neighbouring sites. In particular, we show how to efficiently prepare particles in edge modes in three distinct Floquet topological regimes in a periodically driven honeycomb lattice. Controlling the height and amplitude of the potential step, we characterize the emergence of edge modes and the dependence of their group velocity on the sharpness of the potential step. Our direct observation of topological edge modes provides a tool to study topological phases of matter in the presence of disorder and interactions, where conventional bulk observables are not applicable."
     ],
     "image": "assets/news/2024-06-10-observation-of-topological-edge-modes.jpg",
     "topics": [
       "k-hexagonal"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Real-space detection and manipulation of topological edge modes with ultracold atoms",
+      "authors": "Christoph Braun, Raphaël Saint-Jalm, Alexander Hesse, Johannes Arceri, Immanuel Bloch, Monika Aidelsburger",
+      "journal": "Nature Physics !{20}, 1306-1312 (2024)",
+      "url": "https://doi.org/10.1038/s41567-024-02506-z",
+      "arxiv": "2304.01980"
+    }
   },
   {
     "id": "2024-06-04-new-group-member-zhichao-yuan",
@@ -890,15 +961,21 @@
     "body": [
       "Our recent study on disorder-induced Floquet topological phase transitions has been published!",
       "Calculated phase transition boundary between a Floquet topological insulator (FTI) and an Anomalous Floquet topological insulator (AFTI) for correlated and uncorrelated disorder.",
-      "The impact of weak disorder and its spatial correlation on the topology of a Floquet system is not wellunderstood so far. In this study, we investigate a model closely related to a two-dimensional Floquet system that has been realized in our K-hexagonal lattice experiment. In the absence of disorder, we determine the phase diagram and identify an exotic phase characterized by edge states with alternating chirality in adjacent gaps. When weak disorder is introduced, we examine the disorder-averaged Bott index and analyze why the anomalous Floquet topological insulator is favored by both uncorrelated and correlated disorder, with the latter having a stronger effect. For a system with a ring-shaped gap in the energy spectrum, the Born approximation fails to explain the topological phase transition, unlike for a system with a pointlike gap.",
-      "Original publication:Floquet topological phase transitions induced by uncorrelated or correlated disorderJun-Hui Zheng, Arijit Dutta, Monika Aidelsburger, Walter HofstetterPhys. Rev. B 109, 184201 (2024)"
+      "The impact of weak disorder and its spatial correlation on the topology of a Floquet system is not wellunderstood so far. In this study, we investigate a model closely related to a two-dimensional Floquet system that has been realized in our K-hexagonal lattice experiment. In the absence of disorder, we determine the phase diagram and identify an exotic phase characterized by edge states with alternating chirality in adjacent gaps. When weak disorder is introduced, we examine the disorder-averaged Bott index and analyze why the anomalous Floquet topological insulator is favored by both uncorrelated and correlated disorder, with the latter having a stronger effect. For a system with a ring-shaped gap in the energy spectrum, the Born approximation fails to explain the topological phase transition, unlike for a system with a pointlike gap."
     ],
     "image": "assets/news/2024-05-01-disorder-induced-topological-phase-transitions.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Floquet topological phase transitions induced by uncorrelated or correlated disorder",
+      "authors": "Jun-Hui Zheng, Arijit Dutta, Monika Aidelsburger, Walter Hofstetter",
+      "journal": "Phys. Rev. B !{109}, 184201 (2024)",
+      "url": "https://doi.org/10.1103/physrevb.109.184201",
+      "arxiv": "2309.07035"
+    }
   },
   {
     "id": "2024-04-16-cold-atom-elevator",
@@ -926,15 +1003,21 @@
     "body": [
       "Our study on frustrated extended BHMs, which could be realized in an anti-magic wavelength lattice with Cs atoms was published in PRL!",
       "Schematic illustration of the state-dependent optical lattice at the anti-magic-wavelength λ and Raman-assisted tunneling between neighboring sites. The state-dependent lattice can be seen as two shifted sub-lattices with an effective lattice spacing of λ/4.",
-      "The study of geometrically frustrated many-body quantum systems is of central importance to uncover novel quantum mechanical effects. We design a scheme where ultracold bosons trapped in a one-dimensional state-dependent optical lattice are modeled by a frustrated Bose-Hubbard Hamiltonian. A derivation of the Hamiltonian parameters based on Cesium atoms, further show large tunability of contact and nearest-neighbour interactions. For pure contact repulsion, we discover the presence of two phases peculiar to frustrated quantum magnets: the bond-order-wave insulator with broken inversion symmetry and a chiral superfluid. When the nearest-neighbour repulsion becomes sizeable, a further density-wave insulator with broken translational symmetry can appear. We show that the phase transition between the two spontaneously-symmetry-broken phases is continuous, thus representing a one-dimensional deconfined quantum critical point not captured by the Landau–Ginzburg-Wilson symmetry-breaking paradigm. Our results provide a solid ground to unveil the novel quantum physics induced by the interplay of non-local interactions, geometrical frustration, and quantum fluctuations.",
-      "Frustrated Extended Bose-Hubbard Model and Deconfined Quantum Critical Points with Optical Lattices at the Antimagic WavelengthNiccolò Baldelli, Cesar R. Cabrera, Sergi Julià-Farré, Monika Aidelsburger, and Luca BarbieroPhys. Rev. Lett. 132, 153401 (2024)"
+      "The study of geometrically frustrated many-body quantum systems is of central importance to uncover novel quantum mechanical effects. We design a scheme where ultracold bosons trapped in a one-dimensional state-dependent optical lattice are modeled by a frustrated Bose-Hubbard Hamiltonian. A derivation of the Hamiltonian parameters based on Cesium atoms, further show large tunability of contact and nearest-neighbour interactions. For pure contact repulsion, we discover the presence of two phases peculiar to frustrated quantum magnets: the bond-order-wave insulator with broken inversion symmetry and a chiral superfluid. When the nearest-neighbour repulsion becomes sizeable, a further density-wave insulator with broken translational symmetry can appear. We show that the phase transition between the two spontaneously-symmetry-broken phases is continuous, thus representing a one-dimensional deconfined quantum critical point not captured by the Landau–Ginzburg-Wilson symmetry-breaking paradigm. Our results provide a solid ground to unveil the novel quantum physics induced by the interplay of non-local interactions, geometrical frustration, and quantum fluctuations."
     ],
     "image": "assets/news/2024-04-08-frustrated-extended-bose-hubbard-models.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Frustrated extended Bose-Hubbard model and deconfined quantum critical points with optical lattices at the anti-magic wavelength",
+      "authors": "Niccolò Baldelli, Cesar R. Cabrera, Sergi Julià-Farré, Monika Aidelsburger, Luca Barbiero",
+      "journal": "Phys. Rev. Lett. !{132}, 153401 (2024)",
+      "url": "https://doi.org/10.1103/physrevlett.132.153401",
+      "arxiv": "2309.03193"
+    }
   },
   {
     "id": "2024-04-05-new-group-member-moritz-hornung",
@@ -977,15 +1060,21 @@
     "body": [
       "Our theoretical study on Anomalous Floquet Anderson insulators in periodically-driven honeycomb lattices was published in Physical Review B!",
       "Schematic illustration of the periodically-driven honeycomb lattice used in this work.",
-      "Periodically-driven systems can support phases of matter that are fundamentally different compared to static systems. One particularly intriguing example are so-called anomalous Floquet Anderson insulators, (AFAIs), which support a fully localized bulk that coexists with extended chiral edge modes. Anomalous Floquet Anderson insulators have been theoretically predicted in step-wise periodically-driven models, but its stability under more general driving protocols hasn't been determined and no experimental realizations have been reported so far. We show that adding disorder to the anomalous Floquet topological insulator realized in our K-lab with a continuous driving protocol, supports an AFAI phase, where, for a range of disorder strengths, all the time averaged bulk states become localized, while the pumped charge in a Laughlin pump setup remains quantized.",
-      "Anomalous Floquet Anderson insulator in a continuously driven optical lattice,Arijit Dutta, Efe Sen, Jun-Hui Zheng, Monika Aidelsburger and Walter HofstetterPhysical Review B 109, L121114 (2024)"
+      "Periodically-driven systems can support phases of matter that are fundamentally different compared to static systems. One particularly intriguing example are so-called anomalous Floquet Anderson insulators, (AFAIs), which support a fully localized bulk that coexists with extended chiral edge modes. Anomalous Floquet Anderson insulators have been theoretically predicted in step-wise periodically-driven models, but its stability under more general driving protocols hasn't been determined and no experimental realizations have been reported so far. We show that adding disorder to the anomalous Floquet topological insulator realized in our K-lab with a continuous driving protocol, supports an AFAI phase, where, for a range of disorder strengths, all the time averaged bulk states become localized, while the pumped charge in a Laughlin pump setup remains quantized."
     ],
     "image": "assets/news/2024-03-15-anomalous-floquet-anderson-insulators.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "The anomalous Floquet Anderson insulator in a continuously driven optical lattice",
+      "authors": "Arijit Dutta, Efe Sen, Jun-Hui Zheng, Monika Aidelsburger, Walter Hofstetter",
+      "journal": "Phys. Rev. B !{109}, L121114 (2024)",
+      "url": "https://doi.org/10.1103/physrevb.109.l121114",
+      "arxiv": "2312.13589"
+    }
   },
   {
     "id": "2024-03-04-new-group-member-kunal-singh",
@@ -1026,15 +1115,21 @@
     "body": [
       "We submitted our recent study on the detection of local kinetic operators!",
       "Schematic illustration of the projection of quantum many-body wave function onto isolated double wells for realizating basis rotations before readout.",
-      "Quantum gas microscopes have revolutionized quantum simulations with ultracold atoms, allowing to measure local observables and snapshots of quantum states. However, measurements so far were mostly carried out in the occupation basis. In this work, we demonstrate how all kinetic operators, such as kinetic energy or current operators, can be measured and manipulated with single bond resolution. Beyond simple expectation values of these observables, the single-shot measurements allow to access full counting statistics and complex correlation functions. Our work paves the way for the implementation of efficient quantum state tomography and hybrid quantum computing protocols for itinerant particles on a lattice. In addition, we demonstrate how site-resolved programmable potentials enable a spatially-selective, parallel readout in different bases as well as the engineering of arbitrary initial states.",
-      "Local readout and control of current and kinetic energy operators in optical latticesAlexander Impertro, Simon Karch, Julian F. Wienand, SeungJung Huh, Christian Schweizer, Immanuel Bloch, Monika AidelsburgerPreprint arXiv:2312.13268"
+      "Quantum gas microscopes have revolutionized quantum simulations with ultracold atoms, allowing to measure local observables and snapshots of quantum states. However, measurements so far were mostly carried out in the occupation basis. In this work, we demonstrate how all kinetic operators, such as kinetic energy or current operators, can be measured and manipulated with single bond resolution. Beyond simple expectation values of these observables, the single-shot measurements allow to access full counting statistics and complex correlation functions. Our work paves the way for the implementation of efficient quantum state tomography and hybrid quantum computing protocols for itinerant particles on a lattice. In addition, we demonstrate how site-resolved programmable potentials enable a spatially-selective, parallel readout in different bases as well as the engineering of arbitrary initial states."
     ],
     "image": "assets/news/2023-12-20-new-preprint-on-local-kinetic-operators.jpg",
     "topics": [
       "cs-microscope"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Local readout and control of current and kinetic energy operators in optical lattices",
+      "authors": "Alexander Impertro, Simon Karch, Julian F. Wienand, SeungJung Huh, Christian Schweizer, Immanuel Bloch, Monika Aidelsburger",
+      "journal": "Phys. Rev. Lett. !{133}, 063401 (2024)",
+      "url": "https://doi.org/10.1103/physrevlett.133.063401",
+      "arxiv": "2312.13268"
+    }
   },
   {
     "id": "2023-06-15-quantum-simulation-of-u-1-lgts",
@@ -1043,8 +1138,7 @@
     "summary": "Our new proposal for the simulation of U(1) QLMs with Yb atoms was published in PRX Quantum!",
     "body": [
       "Our new proposal for the simulation of U(1) QLMs with Yb atoms was published in PRX Quantum!",
-      "We introduce a method for quantum simulation of U(1) lattice gauge theories coupled to matter, utilizing alkaline-earth(-like) atoms in state-dependent optical lattices. The proposal enables the study of both gauge and fermionic matter fields without integrating out one of them in one and two dimensions. We focus on a realistic and robust implementation that utilizes the long-lived metastable clock state available in alkaline-earth(-like) atomic species. Starting from an ab initio modeling of the experimental setting, we systematically carry out a derivation of the target U(1) gauge theory. This approach allows us to identify and address conceptual and practical challenges for the implementation of lattice gauge theories that—while pivotal for a successful implementation—have never been rigorously addressed in the literature: those include the specific engineering of lattice potentials to achieve the desired structure of Wannier functions and the subtleties involved in realizing the proper separation of energy scales to enable gauge-invariant dynamics. We discuss realistic experiments that can be carried out within such a platform using the fermionic isotope 173Yb, addressing via simulations all key sources of imperfections, and provide concrete parameter estimates for relevant energy scales in both one- and two-dimensional settings.",
-      "Ab Initio Derivation of Lattice-Gauge-Theory Dynamics for Cold Gases in Optical LatticesFederica Maria Surace, Pierre Fromholz, Nelson Darkwah Oppong, Marcello Dalmonte, Monika Aidelsburger, PRX Quantum 4, 020330 (2023)"
+      "We introduce a method for quantum simulation of U(1) lattice gauge theories coupled to matter, utilizing alkaline-earth(-like) atoms in state-dependent optical lattices. The proposal enables the study of both gauge and fermionic matter fields without integrating out one of them in one and two dimensions. We focus on a realistic and robust implementation that utilizes the long-lived metastable clock state available in alkaline-earth(-like) atomic species. Starting from an ab initio modeling of the experimental setting, we systematically carry out a derivation of the target U(1) gauge theory. This approach allows us to identify and address conceptual and practical challenges for the implementation of lattice gauge theories that—while pivotal for a successful implementation—have never been rigorously addressed in the literature: those include the specific engineering of lattice potentials to achieve the desired structure of Wannier functions and the subtleties involved in realizing the proper separation of energy scales to enable gauge-invariant dynamics. We discuss realistic experiments that can be carried out within such a platform using the fermionic isotope 173Yb, addressing via simulations all key sources of imperfections, and provide concrete parameter estimates for relevant energy scales in both one- and two-dimensional settings."
     ],
     "image": "assets/news/2023-06-15-quantum-simulation-of-u-1-lgts.jpg",
     "topics": [
@@ -1052,7 +1146,14 @@
     ],
     "people": [],
     "link": "",
-    "thumb": "assets/news/2023-06-15-quantum-simulation-of-u-1-lgts-thumb.jpg"
+    "thumb": "assets/news/2023-06-15-quantum-simulation-of-u-1-lgts-thumb.jpg",
+    "publication": {
+      "title": "Ab initio derivation of lattice gauge theory dynamics for cold gases in optical lattices",
+      "authors": "Federica Maria Surace, Pierre Fromholz, Nelson Darkwah Oppong, Marcello Dalmonte, Monika Aidelsburger",
+      "journal": "PRX Quantum !{4}, 020330 (2023)",
+      "url": "https://doi.org/10.1103/prxquantum.4.020330",
+      "arxiv": "2301.03474"
+    }
   },
   {
     "id": "2023-06-05-review-topological-pumping-mcqst",
@@ -1061,15 +1162,21 @@
     "summary": "Our review on topological pumping was featured by MCQST!",
     "body": [
       "Our review on topological pumping was featured by MCQST!",
-      "Thouless pumping provides one of the simplest manifestations of topology in quantum systems and has attracted a lot of recent interest, both theoretically and experimentally. Since the seminal works by David Thouless and Qian Niu in 1983 and 1984, it has been argued that the quantization of the pumped charge is robust against weak disorder, but a clear characterization of the localization properties of the relevant states, and the breakdown of quantized transport in the presence of interaction or out of the adiabatic approximation, has long been debated. Thouless pumping is also the first example of a topological phase emerging in a periodically driven system. Driven systems can exhibit exotic topological phases without any static analogue and have been the subject of many recent proposals both in fermionic and in bosonic systems. Recent experimental studies have been performed in diverse platforms ranging from cold atoms to photonics and condensed-matter systems. This Review serves as a basis to understand the robustness of the topology of slowly driven systems and also highlights the rich properties of topological pumps and their diverse range of applications. Examples include systems with synthetic dimensions or work towards understanding higher-order topological phases, which underline the relevance of topological pumping for the fast-growing field of topological quantum matter.",
-      "Thouless pumping and topology,Roberta Citro, Monika Aidelsburger, Nature Reviews Physics 5, 87–101 (2023)"
+      "Thouless pumping provides one of the simplest manifestations of topology in quantum systems and has attracted a lot of recent interest, both theoretically and experimentally. Since the seminal works by David Thouless and Qian Niu in 1983 and 1984, it has been argued that the quantization of the pumped charge is robust against weak disorder, but a clear characterization of the localization properties of the relevant states, and the breakdown of quantized transport in the presence of interaction or out of the adiabatic approximation, has long been debated. Thouless pumping is also the first example of a topological phase emerging in a periodically driven system. Driven systems can exhibit exotic topological phases without any static analogue and have been the subject of many recent proposals both in fermionic and in bosonic systems. Recent experimental studies have been performed in diverse platforms ranging from cold atoms to photonics and condensed-matter systems. This Review serves as a basis to understand the robustness of the topology of slowly driven systems and also highlights the rich properties of topological pumps and their diverse range of applications. Examples include systems with synthetic dimensions or work towards understanding higher-order topological phases, which underline the relevance of topological pumping for the fast-growing field of topological quantum matter."
     ],
     "image": "assets/news/2023-06-05-review-topological-pumping-mcqst.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Thouless pumping and topology",
+      "authors": "Roberta Citro, Monika Aidelsburger",
+      "journal": "Nature Reviews Physics !{5}, 87-101 (2023)",
+      "url": "https://doi.org/10.1038/s42254-022-00545-0",
+      "arxiv": "2210.02050"
+    }
   },
   {
     "id": "2023-05-31-state-dependent-potentials-for-neutral-yb-atoms",
@@ -1079,15 +1186,21 @@
     "body": [
       "Our paper on state-dependent potentials for neutral Yb atoms was published!",
       "Left: Schematic of the experimental setup. Right: Differential light shift introduced by the additional laser beam resolved via clock spectroscopy.",
-      "We present measurements of three distinctive state-(in)dependent wavelengths for the ^{1}S_{0}−^{3}P_{0} clock transition in ^{174}Yb atoms. Specifically, we determine two magic wavelengths at 652.281(21)THz and 542.50205(19)THz, where the differential light shift on the ^{1}S_{0}−^{3}P_{0} clock transition vanishes, and one tune-out wavelength at 541.8325(4)THz, where the polarizability of the ^{1}S_{0} ground state exhibits a zero crossing. The two new magic wavelengths are identified by spectroscopically interrogating cold ^{174}Yb atoms on the clock transition in a one-dimensional optical lattice. The ground-state tune-out wavelength is determined via a parametric heating scheme. With a simple empirical model, we then extrapolate the ground and excited state polarizability over a broad range of wavelengths in the visible spectrum.",
-      "State-dependent potentials for the ^{1}S_{0} and ^{3}P_{0} clock states of neutral ytterbium atoms,Tim O. Höhn*, Etienne Staub*, Guillaume Brochier, Nelson Darkwah Oppong, Monika Aidelsburger,Phys. Rev. A 108, 053325 (2023)"
+      "We present measurements of three distinctive state-(in)dependent wavelengths for the ^{1}S_{0}−^{3}P_{0} clock transition in ^{174}Yb atoms. Specifically, we determine two magic wavelengths at 652.281(21)THz and 542.50205(19)THz, where the differential light shift on the ^{1}S_{0}−^{3}P_{0} clock transition vanishes, and one tune-out wavelength at 541.8325(4)THz, where the polarizability of the ^{1}S_{0} ground state exhibits a zero crossing. The two new magic wavelengths are identified by spectroscopically interrogating cold ^{174}Yb atoms on the clock transition in a one-dimensional optical lattice. The ground-state tune-out wavelength is determined via a parametric heating scheme. With a simple empirical model, we then extrapolate the ground and excited state polarizability over a broad range of wavelengths in the visible spectrum."
     ],
     "image": "assets/news/2023-05-31-state-dependent-potentials-for-neutral-yb-atoms.jpg",
     "topics": [
       "yb-hybrid"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "State-dependent potentials for the ^{1}S_{0} and ^{3}P_{0} clock states of neutral ytterbium atoms",
+      "authors": "Tim O. Höhn, Etienne Staub, Guillaume Brochier, Nelson Darkwah Oppong, Monika Aidelsburger",
+      "journal": "Phys. Rev. A !{108}, 053325 (2023)",
+      "url": "https://doi.org/10.1103/PhysRevA.108.053325",
+      "arxiv": "2305.20084"
+    }
   },
   {
     "id": "2023-05-25-david-groters-wins-mcqst-master-s-award",
@@ -1115,15 +1228,21 @@
     "body": [
       "Our paper on quantum simulation of chiral spin liquids has been published by PRX Quantum!",
       "Prof. N. Goldman Illustration by H. Ritsch",
-      "We propose a scheme to implement Kitaev’s honeycomb model with cold atoms, based on a periodic (Floquet) drive, in view of realizing and probing non-Abelian chiral spin liquids using quantum simulators. We derive the effective Hamiltonian to leading order in the inverse-frequency expansion, and show that the drive opens up a topological gap in the spectrum without mixing the effective Majorana and vortex degrees of freedom. We address the challenge of probing the physics of Majorana fermions, while having access only to the original composite spin degrees of freedom. Specifically, we propose to detect the properties of the chiral spin liquid phase using gap spectroscopy and edge quenches in the presence of the Floquet drive. The resulting chiral edge signal, which relates to the thermal Hall effect associated with neutral Majorana currents, is found to be robust for realistically prepared states. By combining strong interactions with Floquet engineering, our work paves the way for future studies of non-Abelian excitations and quantized thermal transport using quantum simulators.Original publication:",
-      "Engineering and Probing Non-Abelian Chiral Spin Liquids Using Periodically Driven Ultracold Atoms,Bo-Ye Sun, Nathan Goldman, Monika Aidelsburger, and Marin Bukov, PRX Quantum 4, 020329 (2023)"
+      "We propose a scheme to implement Kitaev’s honeycomb model with cold atoms, based on a periodic (Floquet) drive, in view of realizing and probing non-Abelian chiral spin liquids using quantum simulators. We derive the effective Hamiltonian to leading order in the inverse-frequency expansion, and show that the drive opens up a topological gap in the spectrum without mixing the effective Majorana and vortex degrees of freedom. We address the challenge of probing the physics of Majorana fermions, while having access only to the original composite spin degrees of freedom. Specifically, we propose to detect the properties of the chiral spin liquid phase using gap spectroscopy and edge quenches in the presence of the Floquet drive. The resulting chiral edge signal, which relates to the thermal Hall effect associated with neutral Majorana currents, is found to be robust for realistically prepared states. By combining strong interactions with Floquet engineering, our work paves the way for future studies of non-Abelian excitations and quantized thermal transport using quantum simulators.Original publication:"
     ],
     "image": "assets/news/2023-05-24-proposal-for-studying-chiral-spin-liquids.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Engineering and probing non-Abelian chiral spin liquids using periodically driven ultracold atoms",
+      "authors": "Bo-Ye Sun, Nathan Goldman, Monika Aidelsburger, Marin Bukov",
+      "journal": "PRX Quantum !{4}, 020329 (2023)",
+      "url": "https://doi.org/10.1103/prxquantum.4.020329",
+      "arxiv": "2211.09777"
+    }
   },
   {
     "id": "2023-04-04-real-space-detection-of-topological-edge-modes",
@@ -1132,8 +1251,7 @@
     "summary": "Conventional topological insulators exhibit exotic gapless edge or surface states, as a result of non-trivial bulk topological properties. In periodically-driven systems the bulk-b…",
     "body": [
       "Conventional topological insulators exhibit exotic gapless edge or surface states, as a result of non-trivial bulk topological properties. In periodically-driven systems the bulk-boundary correspondence is fundamentally modified and knowledge about conventional bulk topological invariants is insufficient.",
-      "Conventional topological insulators exhibit exotic gapless edge or surface states, as a result of non-trivial bulk topological properties. In periodically-driven systems the bulk-boundary correspondence is fundamentally modified and knowledge about conventional bulk topological invariants is insufficient. While ultracold atoms provide excellent settings for clean realizations of Floquet protocols, the observation of real-space edge modes has so far remained elusive. Here we demonstrate an experimental protocol for realizing chiral edge modes in optical lattices, by creating a topological interface using a potential step that is generated with a programmable optical potential. We show how to efficiently prepare particles in these edge modes in three distinct Floquet topological regimes that are realized in a periodically-driven honeycomb lattice. Controlling the height and sharpness of the potential step, we study how edge modes emerge at the interface and how the group velocity of the particles is modified as the sharpness of the potential step is varied.",
-      "Real-space detection and manipulation of topological edge modes with ultracold atoms, Christoph Braun, Raphaël Saint-Jalm, Alexander Hesse, Johannes Arceri, Immanuel Bloch, Monika Aidelsburger, arXiv:2304.01980"
+      "Conventional topological insulators exhibit exotic gapless edge or surface states, as a result of non-trivial bulk topological properties. In periodically-driven systems the bulk-boundary correspondence is fundamentally modified and knowledge about conventional bulk topological invariants is insufficient. While ultracold atoms provide excellent settings for clean realizations of Floquet protocols, the observation of real-space edge modes has so far remained elusive. Here we demonstrate an experimental protocol for realizing chiral edge modes in optical lattices, by creating a topological interface using a potential step that is generated with a programmable optical potential. We show how to efficiently prepare particles in these edge modes in three distinct Floquet topological regimes that are realized in a periodically-driven honeycomb lattice. Controlling the height and sharpness of the potential step, we study how edge modes emerge at the interface and how the group velocity of the particles is modified as the sharpness of the potential step is varied."
     ],
     "image": "assets/news/2023-04-04-real-space-detection-of-topological-edge-modes.jpg",
     "topics": [
@@ -1141,7 +1259,14 @@
     ],
     "people": [],
     "link": "",
-    "thumb": "assets/news/2023-04-04-real-space-detection-of-topological-edge-modes-thumb.jpg"
+    "thumb": "assets/news/2023-04-04-real-space-detection-of-topological-edge-modes-thumb.jpg",
+    "publication": {
+      "title": "Real-space detection and manipulation of topological edge modes with ultracold atoms",
+      "authors": "Christoph Braun, Raphaël Saint-Jalm, Alexander Hesse, Johannes Arceri, Immanuel Bloch, Monika Aidelsburger",
+      "journal": "Nature Physics !{20}, 1306-1312 (2024)",
+      "url": "https://doi.org/10.1038/s41567-024-02506-z",
+      "arxiv": "2304.01980"
+    }
   },
   {
     "id": "2023-03-30-solitons-in-the-sine-gordon-model",
@@ -1151,15 +1276,21 @@
     "body": [
       "Our theoretical study on the sine-Gordon model was published in PRX Quantum!",
       "The creation of solitons in coupled Bose-Hubbard chains. Top: The soliton can be created by applying a chemical-potential gradient between the two chains in one half of the system. Bottom: The resulting profile of the mean local current for one soliton.",
-      "The sine-Gordon model emerges as a low-energy theory in a plethora of quantum many-body systems. Here, we theoretically investigate tunnel-coupled Bose-Hubbard chains with strong repulsive interactions as a realization of the sine-Gordon model deep in the quantum regime. We propose protocols for quantum gas microscopes of ultracold atoms to prepare and analyze solitons, that are the fundamental topological excitations of the emergent sine-Gordon theory. With numerical simulations based on matrix product states we characterize the preparation and detection protocols and discuss the experimental requirements.",
-      "Original publication:Preparing and Analyzing Solitons in the sine-Gordon Model with Quantum Gas MicroscopesElisabeth Wybo, Alvise Bastianello, Monika Aidelsburger, Immanuel Bloch, Michael Knap,PRX Quantum 4, 030308 (2023)"
+      "The sine-Gordon model emerges as a low-energy theory in a plethora of quantum many-body systems. Here, we theoretically investigate tunnel-coupled Bose-Hubbard chains with strong repulsive interactions as a realization of the sine-Gordon model deep in the quantum regime. We propose protocols for quantum gas microscopes of ultracold atoms to prepare and analyze solitons, that are the fundamental topological excitations of the emergent sine-Gordon theory. With numerical simulations based on matrix product states we characterize the preparation and detection protocols and discuss the experimental requirements."
     ],
     "image": "assets/news/2023-03-30-solitons-in-the-sine-gordon-model.jpg",
     "topics": [
       "theory"
     ],
     "people": [],
-    "link": ""
+    "link": "",
+    "publication": {
+      "title": "Preparing and Analyzing Solitons in the sine-Gordon Model with Quantum Gas Microscopes",
+      "authors": "Elisabeth Wybo, Alvise Bastianello, Monika Aidelsburger, Immanuel Bloch, Michael Knap",
+      "journal": "PRX Quantum !{4}, 030308 (2023)",
+      "url": "https://doi.org/10.1103/prxquantum.4.030308",
+      "arxiv": "2303.16221"
+    }
   },
   {
     "id": "2023-02-09-new-optical-table",
