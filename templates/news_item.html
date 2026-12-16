@@ -7,7 +7,7 @@
   <h1>{{ n.title|supsub }}</h1>
   <time datetime="{{ n.date }}">{{ n.date | pretty_date }}</time>
   {% if n.image %}{{ m.img(n.image, n.title|plain, 'feature') }}{% endif %}
-  {% for p in n.body %}<p>{{ p|supsub }}</p>{% endfor %}
+  {% for p in n.body %}<p>{{ p|supsub|arxivlink }}</p>{% endfor %}
   {% if n.images %}<div class="gallery">{% for g in n.images %}<a href="{{ rel }}{{ g }}">{{ m.img(g, n.title, 'gallery-img') }}</a>{% endfor %}</div>{% endif %}
   {% if n.link %}<p><a href="{{ n.link }}" rel="noopener">Read more →</a></p>{% endif %}
   <p class="tags">{% for t in n.topics %}<a class="tag" href="{{ rel }}research/{{ t }}.html">{{ research_by_id[t].short }}</a>{% endfor %}

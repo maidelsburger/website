@@ -37,6 +37,15 @@ def supsub(text):
     return Markup(t)
 
 
+def arxiv_links(text):
+    """Turn arXiv:XXXX.XXXXX references into links. Apply after supsub, outside of <a> contexts."""
+    import re
+    from markupsafe import Markup
+    t = re.sub(r"arXiv:(\d{4}\.\d{4,5})",
+               r'<a href="https://arxiv.org/abs/\1" rel="noopener">arXiv:\1</a>', str(text))
+    return Markup(t)
+
+
 def plain_fmt(text):
     """Strip ^{...}/_{...}/*{...}/!{...} markup for plain-text contexts (title tags, alt attributes)."""
     import re
@@ -124,6 +133,7 @@ def build():
     env.filters["pretty_date"] = pretty_date
     env.filters["obfuscate"] = obfuscate
     env.filters["supsub"] = supsub
+    env.filters["arxivlink"] = arxiv_links
     env.filters["plain"] = plain_fmt
     import hashlib
     css_v = hashlib.md5((ROOT / "static/css/style.css").read_bytes()).hexdigest()[:10]
