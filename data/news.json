@@ -6,8 +6,7 @@
     "summary": "We demonstrate site-resolved imaging of fermionic ^{171}Yb in a clock-magic 3D optical lattice — with the entire preparation of a single 2D layer of ultracold fermions based on direct laser cooling and matter-wave refocusing, without any evaporative cooling.",
     "body": [
       "We demonstrate site-resolved imaging of fermionic ^{171}Yb in a clock-magic 3D optical lattice — with the entire preparation of a single 2D layer of ultracold fermions based on direct laser cooling and matter-wave refocusing, without any evaporative cooling.",
-      "In our SQM lab we load fermionic ^{171}Yb atoms from a magneto-optical trap into several planes of a clock-magic three-dimensional optical lattice with 380 nm in-plane spacing and cool them with in-lattice molasses and clock sideband cooling. Released into a tightly focused light sheet that acts as a matter-wave lens, the atoms refocus at its center and are recaptured into a single plane, reaching a 3D motional ground-state fraction of 95%. Fluorescence imaging on the broad ^{1}S_{0} → ^{1}P_{1} transition resolves single lattice sites, and a convolutional autoencoder trained without supervision reconstructs the on-site occupations with a fidelity of 99.82% per atom across a region of about 7000 lattice sites. Since the sample is cooled in the lattice rather than by evaporation, atoms could be reused or replaced from a reservoir after imaging — paving the way to continuous fermionic quantum simulators.",
-      "Original publication: A fermionic ^{171}Yb clock-magic microscope enabled by matter-wave refocusing, René A. Villela, Er Zu, Fabian Maier, Jeremy L. Tanlimco, Leonardo Bezzo, Ronen M. Kroeze, Monika Aidelsburger, arXiv:2612.24789"
+      "In our SQM lab we load fermionic ^{171}Yb atoms from a magneto-optical trap into several planes of a clock-magic three-dimensional optical lattice with 380 nm in-plane spacing and cool them with in-lattice molasses and clock sideband cooling. Released into a tightly focused light sheet that acts as a matter-wave lens, the atoms refocus at its center and are recaptured into a single plane, reaching a 3D motional ground-state fraction of 95%. Fluorescence imaging on the broad ^{1}S_{0} → ^{1}P_{1} transition resolves single lattice sites, and a convolutional autoencoder trained without supervision reconstructs the on-site occupations with a fidelity of 99.82% per atom across a region of about 7000 lattice sites. Since the sample is cooled in the lattice rather than by evaporation, atoms could be reused or replaced from a reservoir after imaging — paving the way to continuous fermionic quantum simulators."
     ],
     "image": "assets/news/2026-12-16-yb-clock-magic-microscope.jpg",
     "topics": [
@@ -15,7 +14,12 @@
     ],
     "people": [],
     "link": "https://arxiv.org/abs/2612.24789",
-    "thumb": "assets/news/2026-12-16-yb-clock-magic-microscope-thumb.jpg"
+    "thumb": "assets/news/2026-12-16-yb-clock-magic-microscope-thumb.jpg",
+    "publication": {
+      "title": "A fermionic ^{171}Yb clock-magic microscope enabled by matter-wave refocusing",
+      "authors": "René A. Villela, Er Zu, Fabian Maier, Jeremy L. Tanlimco, Leonardo Bezzo, Ronen M. Kroeze, Monika Aidelsburger",
+      "arxiv": "2612.24789"
+    }
   },
   {
     "id": "2026-12-04-first-yb-tweezer-array",
@@ -42,8 +46,7 @@
     "summary": "We explore the interplay of topology and disorder in driven honeycomb lattices and observe the coexistence of chiral edge transport and disorder-induced bulk localization — a hallmark of the anomalous Floquet-Anderson insulator.",
     "body": [
       "We explore the interplay of topology and disorder in driven honeycomb lattices and observe the coexistence of chiral edge transport and disorder-induced bulk localization — a hallmark of the anomalous Floquet-Anderson insulator.",
-      "Anomalous Floquet topological insulators are out-of-equilibrium phases of matter with no static counterpart: they can host topologically protected edge transport even when all bulk states are localized by disorder — the anomalous Floquet-Anderson insulator. Building on our previous work on disorder-driven topological phase transitions, we probe this regime by tracking the real-space dynamics of atomic wave packets in disordered, periodically driven optical honeycomb lattices, both in the bulk and at a topological interface. In the anomalous Floquet regime we find that the bulk expansion depends non-monotonically on the disorder strength while chiral edge transport persists — behavior that is absent in the conventional Haldane regime realized in the same lattice. These results pave the way for future studies of interacting Floquet topological phases.",
-      "Original publication: Exploring anomalous Floquet-Anderson insulators with ultracold atoms in optical lattices, Johannes Arceri, Moritz Hornung, Dizhou Xie, Christoph Braun, Monika Aidelsburger, arXiv:2611.39385"
+      "Anomalous Floquet topological insulators are out-of-equilibrium phases of matter with no static counterpart: they can host topologically protected edge transport even when all bulk states are localized by disorder — the anomalous Floquet-Anderson insulator. Building on our previous work on disorder-driven topological phase transitions, we probe this regime by tracking the real-space dynamics of atomic wave packets in disordered, periodically driven optical honeycomb lattices, both in the bulk and at a topological interface. In the anomalous Floquet regime we find that the bulk expansion depends non-monotonically on the disorder strength while chiral edge transport persists — behavior that is absent in the conventional Haldane regime realized in the same lattice. These results pave the way for future studies of interacting Floquet topological phases."
     ],
     "image": "assets/news/2026-12-01-anomalous-floquet-anderson-preprint.jpg",
     "topics": [
@@ -51,7 +54,12 @@
     ],
     "people": [],
     "link": "https://arxiv.org/html/2611.39385",
-    "thumb": "assets/news/2026-12-01-anomalous-floquet-anderson-preprint-thumb.jpg"
+    "thumb": "assets/news/2026-12-01-anomalous-floquet-anderson-preprint-thumb.jpg",
+    "publication": {
+      "title": "Exploring anomalous Floquet-Anderson insulators with ultracold atoms in optical lattices",
+      "authors": "Johannes Arceri, Moritz Hornung, Dizhou Xie, Christoph Braun, Monika Aidelsburger",
+      "arxiv": "2611.39385"
+    }
   },
   {
     "id": "2026-11-19-yao-humboldt-award",
