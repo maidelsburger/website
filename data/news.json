@@ -1,5 +1,28 @@
 [
   {
+    "id": "2026-12-17-christmas-party",
+    "date": "2026-12-17",
+    "title": "Christmas party 2026 — thank you for a great year!",
+    "summary": "We celebrated the end of the year with our group Christmas party — including a proper Feuerzangenbowle. Thank you all for a fantastic 2026. Merry Christmas and a happy new year!",
+    "body": [
+      "Last night we got together for our group Christmas party to celebrate the end of the year — with plenty of good conversations, a proper Feuerzangenbowle, and Emmy the cat keeping us company.",
+      "A huge thank you to everyone in the group for a fantastic 2026 — for all the hard work, the great results, and the wonderful atmosphere in and outside the labs. And thank you so much for the lovely present, I very much appreciate it!",
+      "Fittingly, even this year's Christmas tree came straight out of our data: the tree is a light cone of spreading correlations, and the star on top is real data too — the pattern we use to align the DMD on our caesium quantum gas microscope. Merry Christmas and a happy new year to everyone!"
+    ],
+    "image": "assets/news/2026-12-17-christmas-party.jpg",
+    "thumb": "assets/news/2026-12-17-christmas-party-thumb.jpg",
+    "topics": [],
+    "people": [],
+    "link": "",
+    "images": [
+      "assets/news/2026-12-17-christmas-party-2.jpg",
+      "assets/news/2026-12-17-christmas-party-3.jpg",
+      "assets/news/2026-12-17-christmas-party-4.jpg",
+      "assets/news/2026-12-17-christmas-party-5.jpg",
+      "assets/news/2026-12-17-christmas-party-6.jpg"
+    ]
+  },
+  {
     "id": "2026-12-16-yb-clock-magic-microscope",
     "date": "2026-12-16",
     "title": "Our new preprint: a fermionic ^{171}Yb clock-magic quantum gas microscope!",
